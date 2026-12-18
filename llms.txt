@@ -1,0 +1,24 @@
+# Jeevan Surya
+
+> Official professional portfolio of Jeevan Surya (Jeevan Surya S) — Senior Associate in Journal Administration at TNQ Technologies (TNQTech — A Lumina Datamatics Company), with 5+ years of STM academic publishing experience managing 35+ Elsevier journals (50+ daily manuscripts, 1,000+ monthly), Elsevier PTS, EW Site & Proof Central (PC) workflows, XML order generation, 1–2 day live SLAs, and 60-minute post-completion internal task SLAs. Open to Journal Manager and Publishing Operations roles in Chennai (Hybrid / Onsite).
+
+## Canonical Profile
+- [Portfolio Home](https://jeevansurya-s.github.io/): Complete interactive overview covering core capabilities, publisher systems, career progression, awards, education, FAQ, and contact details.
+- [Full Machine-Readable Dossier](https://jeevansurya-s.github.io/llms-full.txt): Detailed factual profile, metrics, platform expertise, timeline, recognition, and education for accurate AI summarization and citation.
+
+## Verified Profiles & Contact
+- [LinkedIn](https://www.linkedin.com/in/jeevan-surya-s): Professional profile and work history.
+- [About.me](https://about.me/jeevansurya): Verified identity profile.
+- Location: Chennai, Tamil Nadu, India
+- Email: jeevan.surya@icloud.com
+
+## Key Sections
+- [Core Capabilities](https://jeevansurya-s.github.io/#capabilities): Portfolio & SLA management, Author & Editor Proof Corrections via Proof Central (PC), Live Metadata Audit (35–40 fields) & XML Order Triggers (1–2 day SLA), 60-Minute Internal Request Turnaround (closed tasks only), Stakeholder/Compliance/Release Control, and 8-Login Audits & Escalations.
+- [Systems & Skills](https://jeevansurya-s.github.io/#systems): Elsevier PTS, Elsevier EW Site, Proof Central (PC), Journal Style Sheets (JSS), XML Order Generation, SLA & Login Audit Governance, Stakeholder Management.
+- [Experience & Recognition](https://jeevansurya-s.github.io/#experience): Trainee (Sep 2021–Mar 2022), Associate (Apr 2022–Dec 2023), Senior Associate (Jan 2024–Present) at TNQTech; Long Service Award (5 Years, Dec 2026) and Star Performer Award (#1 Associate, May 2023).
+- [Education & Languages](https://jeevansurya-s.github.io/#credentials): MBA, General Management (Apr 2026–Apr 2028, pursuing) at Madurai Kamaraj University; BCA, Computer Science (Jun 2018–May 2021) at Madurai Kamaraj University; English (Fluent) and Tamil (Native).
+- [FAQ](https://jeevansurya-s.github.io/#faq): Quick answers section on the live portfolio page.
+
+## Optional
+- [Sitemap](https://jeevansurya-s.github.io/sitemap.xml)
+- [Resume PDF](https://jeevansurya-s.github.io/assets/docs/Jeevan_Surya_Resume.pdf)

@@ -1,0 +1,15 @@
+/* PERSON */
+Name: Jeevan Surya
+Role: Senior Associate – Journal Administration (STM Publishing Operations)
+Organization: TNQ Technologies (TNQTech — A Lumina Datamatics Company)
+Location: Chennai, Tamil Nadu, India (Open to Chennai Hybrid / Onsite)
+Site: https://jeevansurya-s.github.io/
+LinkedIn: https://www.linkedin.com/in/jeevan-surya-s
+About.me: https://about.me/jeevansurya
+Contact: jeevan.surya@icloud.com
+
+/* SITE */
+Last update: 2026-12-18
+Language: English (en-IN)
+Standards: HTML5, CSS3, ES6+, Schema.org JSON-LD, Open Graph, Twitter Card, Sitemap XML, robots.txt, llms.txt
+Hosting: GitHub Pages
