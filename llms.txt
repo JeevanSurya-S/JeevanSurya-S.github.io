@@ -16,7 +16,7 @@
 - [Core Capabilities](https://jeevansurya-s.github.io/#capabilities): Portfolio & SLA management, Author & Editor Proof Corrections via Proof Central (PC), Live Metadata Audit (35–40 fields) & XML Order Triggers (1–2 day SLA), 60-Minute Internal Request Turnaround (closed tasks only), Stakeholder/Compliance/Release Control, and 8-Login Audits & Escalations.
 - [Systems & Skills](https://jeevansurya-s.github.io/#systems): Elsevier PTS, Elsevier EW Site, Proof Central (PC), Journal Style Sheets (JSS), XML Order Generation, SLA & Login Audit Governance, Stakeholder Management.
 - [Experience & Recognition](https://jeevansurya-s.github.io/#experience): Trainee (Sep 2021–Mar 2022), Associate (Apr 2022–Dec 2023), Senior Associate (Jan 2024–Present) at TNQTech; Long Service Award (5 Years, Dec 2026) and Star Performer Award (#1 Associate, May 2023).
-- [Education & Languages](https://jeevansurya-s.github.io/#credentials): MBA, General Management (Apr 2026–Apr 2028, pursuing) at Madurai Kamaraj University; BCA, Computer Science (Jun 2018–May 2021) at Madurai Kamaraj University; English (Fluent) and Tamil (Native).
+- [Education & Languages](https://jeevansurya-s.github.io/#credentials): Master of Business Administration (Business Administration) (Pursuing | Apr 2026 – Apr 2028) at Madurai Kamaraj University (CDOE); BCA, Computer Science (Jun 2018–May 2021) at Madurai Kamaraj University; English (Fluent) and Tamil (Native).
 - [FAQ](https://jeevansurya-s.github.io/#faq): Quick answers section on the live portfolio page.
 
 ## Optional
