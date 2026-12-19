@@ -1242,16 +1242,6 @@ body {
   transform: translateY(0);
 }
 
-/* Subtle Gold Micro-Sparkle Cursor Trail (desktop fine-pointer only) */
-.sparkle-cursor-canvas {
-  position: fixed;
-  inset: 0;
-  width: 100vw;
-  height: 100vh;
-  pointer-events: none;
-  z-index: 999;
-}
-
 /* ==========================================================================
    Scroll-Rise & Entrance Animations (Progressive Enhancement Safe)
    Content remains 100% visible if JavaScript is disabled or slow to load.
