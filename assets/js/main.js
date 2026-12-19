@@ -30,6 +30,9 @@
     mobileDrawer.classList.add("open");
     if (navbar) navbar.classList.add("menu-open");
     menuToggle.setAttribute("aria-expanded", "true");
+    if (document.activeElement && mobileDrawer.contains(document.activeElement)) {
+      document.activeElement.blur();
+    }
     menuOpenScrollY = window.scrollY || document.documentElement.scrollTop || 0;
   }
 
@@ -231,32 +234,7 @@
     });
   });
 
-  // 7. One-Click Email Copy + Toast Feedback
-  const copyBtn = document.getElementById("copyEmailHero");
-  const toast = document.getElementById("toast");
-  let toastTimer = null;
-
-  function showToast(msg) {
-    if (!toast) return;
-    toast.textContent = msg;
-    toast.classList.add("show");
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
-  }
-
-  if (copyBtn) {
-    copyBtn.addEventListener("click", async () => {
-      const email = copyBtn.dataset.email || "jeevan.surya@icloud.com";
-      try {
-        await navigator.clipboard.writeText(email);
-        showToast("Copied " + email);
-      } catch (_) {
-        showToast(email);
-      }
-    });
-  }
-
-  // 7b. Contact Email Brand Card (construct mailto on click; no static mailto in HTML)
+  // 7. Contact Email & WhatsApp Brand Cards (constructed on click; no static targets in HTML)
   const contactEmailCard = document.getElementById("contactEmailCard");
   if (contactEmailCard) {
     contactEmailCard.addEventListener("click", (e) => {
@@ -264,6 +242,18 @@
       const user = "jeevan" + "." + "surya";
       const domain = "icloud" + "." + "com";
       window.location.href = "mail" + "to:" + user + "@" + domain;
+    });
+  }
+
+  const contactWhatsAppCard = document.getElementById("contactWhatsAppCard");
+  if (contactWhatsAppCard) {
+    contactWhatsAppCard.addEventListener("click", (e) => {
+      e.preventDefault();
+      const url = "https://" + "wa.me/" + "theSJS06";
+      const win = window.open(url, "_blank", "noopener,noreferrer");
+      if (!win) {
+        window.location.href = url;
+      }
     });
   }
 
@@ -390,6 +380,135 @@
         animId = null;
       } else if (!document.hidden && !animId) {
         drawFrame();
+      }
+    });
+  }
+
+  // 9. Subtle Gold Micro-Sparkle Cursor Trail (fine-pointer desktop only)
+  const isFinePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  if (isFinePointer && !prefersReducedMotion) {
+    const sparkleCanvas = document.createElement("canvas");
+    sparkleCanvas.className = "sparkle-cursor-canvas";
+    sparkleCanvas.setAttribute("aria-hidden", "true");
+    document.body.appendChild(sparkleCanvas);
+
+    const sCtx = sparkleCanvas.getContext("2d");
+    const goldPalette = ["#F5D076", "#E5B94E", "#FFF3C4"];
+    const MAX_SPARKLES = 35;
+    const SPAWN_INTERVAL_MS = 26;
+    const sparkles = [];
+    let lastSpawnTime = 0;
+    let lastX = -999;
+    let lastY = -999;
+    let sparkleRafId = null;
+    let sDpr = 1;
+
+    function resizeSparkleCanvas() {
+      sDpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      sparkleCanvas.width = Math.floor(w * sDpr);
+      sparkleCanvas.height = Math.floor(h * sDpr);
+      sCtx.setTransform(sDpr, 0, 0, sDpr, 0, 0);
+    }
+
+    function drawFourPointStar(x, y, outerR, innerR) {
+      sCtx.beginPath();
+      for (let i = 0; i < 8; i++) {
+        const r = i % 2 === 0 ? outerR : innerR;
+        const angle = (i * Math.PI) / 4;
+        const px = x + Math.cos(angle) * r;
+        const py = y + Math.sin(angle) * r;
+        if (i === 0) sCtx.moveTo(px, py);
+        else sCtx.lineTo(px, py);
+      }
+      sCtx.closePath();
+      sCtx.fill();
+    }
+
+    function stepSparkles(now) {
+      sCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+
+      for (let i = sparkles.length - 1; i >= 0; i--) {
+        const p = sparkles[i];
+        const age = now - p.born;
+        if (age >= p.life) {
+          sparkles.splice(i, 1);
+          continue;
+        }
+
+        const t = age / p.life;
+        const alpha = (1 - t) * (1 - t) * p.maxAlpha;
+        p.x += p.vx;
+        p.y += p.vy;
+        const size = p.size * (1 - t * 0.4);
+
+        sCtx.save();
+        sCtx.globalAlpha = alpha;
+        sCtx.fillStyle = p.color;
+        sCtx.shadowColor = p.color;
+        sCtx.shadowBlur = p.isStar ? 7 : 5;
+
+        if (p.isStar) {
+          drawFourPointStar(p.x, p.y, size, size * 0.28);
+        } else {
+          sCtx.beginPath();
+          sCtx.arc(p.x, p.y, size * 0.5, 0, Math.PI * 2);
+          sCtx.fill();
+        }
+        sCtx.restore();
+      }
+
+      if (sparkles.length > 0 && !document.hidden) {
+        sparkleRafId = requestAnimationFrame(stepSparkles);
+      } else {
+        sparkleRafId = null;
+      }
+    }
+
+    function onPointerMoveSparkle(e) {
+      const now = performance.now();
+      if (now - lastSpawnTime < SPAWN_INTERVAL_MS) return;
+      const dx = e.clientX - lastX;
+      const dy = e.clientY - lastY;
+      if (dx * dx + dy * dy < 9) return;
+
+      lastSpawnTime = now;
+      lastX = e.clientX;
+      lastY = e.clientY;
+
+      if (sparkles.length >= MAX_SPARKLES) {
+        sparkles.shift();
+      }
+
+      const isStar = Math.random() < 0.3;
+      sparkles.push({
+        x: e.clientX + (Math.random() - 0.5) * 10,
+        y: e.clientY + (Math.random() - 0.5) * 10,
+        vx: (Math.random() - 0.5) * 0.38,
+        vy: 0.22 + Math.random() * 0.42,
+        size: isStar ? 4.5 + Math.random() * 2.5 : 2 + Math.random() * 2,
+        color: goldPalette[Math.floor(Math.random() * goldPalette.length)],
+        maxAlpha: 0.55 + Math.random() * 0.3,
+        isStar,
+        born: now,
+        life: 400 + Math.random() * 150
+      });
+
+      if (!sparkleRafId && !document.hidden) {
+        sparkleRafId = requestAnimationFrame(stepSparkles);
+      }
+    }
+
+    resizeSparkleCanvas();
+    window.addEventListener("resize", resizeSparkleCanvas, { passive: true });
+    document.addEventListener("mousemove", onPointerMoveSparkle, { passive: true });
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden && sparkleRafId) {
+        cancelAnimationFrame(sparkleRafId);
+        sparkleRafId = null;
+        sCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+        sparkles.length = 0;
       }
     });
   }

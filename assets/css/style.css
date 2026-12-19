@@ -236,7 +236,6 @@ body {
 .nav-link:focus-visible,
 .contact-tile:focus-visible,
 .faq-question:focus-visible,
-.footer-links a:focus-visible,
 .inline-link:focus-visible {
   outline: 2px solid var(--accent-blue);
   outline-offset: 2px;
@@ -245,11 +244,6 @@ body {
 .btn-pill {
   border-radius: 999px;
   padding: 8px 16px;
-}
-
-.btn-lg {
-  padding: 12px 22px;
-  font-size: 0.92rem;
 }
 
 .btn-primary {
@@ -261,18 +255,6 @@ body {
   background: #ffffff;
   transform: translateY(-1px);
   box-shadow: 0 8px 24px rgba(248, 250, 252, 0.18);
-}
-
-.btn-secondary {
-  background: rgba(56, 189, 248, 0.12);
-  color: #e0f2fe;
-  border-color: rgba(56, 189, 248, 0.3);
-}
-
-.btn-secondary:hover {
-  background: rgba(56, 189, 248, 0.2);
-  border-color: rgba(56, 189, 248, 0.5);
-  transform: translateY(-1px);
 }
 
 .btn-ghost {
@@ -369,26 +351,24 @@ body {
   border-radius: 10px;
   background: transparent;
   border: 1px solid transparent;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
   transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
 
-.mobile-link:hover,
-.mobile-link:focus-visible {
+@media (hover: hover) and (pointer: fine) {
+  .mobile-link:hover {
+    color: var(--text-primary);
+    background: rgba(255, 255, 255, 0.06);
+    border-color: var(--border-subtle);
+    transform: translateX(3px);
+  }
+}
+
+.mobile-link:active {
   color: var(--text-primary);
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(255, 255, 255, 0.07);
   border-color: var(--border-subtle);
-  transform: translateX(3px);
-}
-
-.mobile-link-resume {
-  color: #bae6fd;
-  background: rgba(56, 189, 248, 0.06);
-  border-color: rgba(56, 189, 248, 0.16);
-}
-
-.mobile-link-resume:hover {
-  background: rgba(56, 189, 248, 0.14);
-  border-color: rgba(56, 189, 248, 0.32);
 }
 
 /* ==========================================================================
@@ -530,19 +510,13 @@ body {
   font-size: clamp(1rem, 1.45vw, 1.16rem);
   color: var(--text-secondary);
   max-width: 710px;
-  margin-bottom: 32px;
+  margin-bottom: 0;
   font-weight: 400;
 }
 
 .hero-subtitle strong {
   color: var(--text-primary);
   font-weight: 600;
-}
-
-.hero-cta-group {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
 }
 
 /* KPI Strip (Enterprise Telemetry Bar) */
@@ -1129,7 +1103,7 @@ body {
 .contact-actions {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  gap: 10px;
   font-style: normal;
 }
 
@@ -1167,8 +1141,9 @@ body {
   flex-direction: row;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  min-height: 58px;
+  gap: 10px;
+  padding: 13px 16px;
+  min-height: 50px;
 }
 
 .contact-brand-main {
@@ -1230,7 +1205,7 @@ body {
   position: relative;
   z-index: 2;
   border-top: 1px solid var(--border-subtle);
-  padding: 28px 0 40px;
+  padding: 28px 0 32px;
 }
 
 .footer-inner {
@@ -1238,28 +1213,9 @@ body {
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 12px 24px;
+  gap: 8px 24px;
   font-size: 0.84rem;
   color: var(--text-muted);
-}
-
-.footer-links {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 16px;
-}
-
-.footer-links a {
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.74rem;
-  color: var(--text-secondary);
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
-
-.footer-links a:hover {
-  color: var(--accent-blue);
 }
 
 /* Toast Notification */
@@ -1284,6 +1240,16 @@ body {
 .toast.show {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* Subtle Gold Micro-Sparkle Cursor Trail (desktop fine-pointer only) */
+.sparkle-cursor-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 999;
 }
 
 /* ==========================================================================
