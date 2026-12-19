@@ -256,6 +256,17 @@
     });
   }
 
+  // 7b. Contact Email Brand Card (construct mailto on click; no static mailto in HTML)
+  const contactEmailCard = document.getElementById("contactEmailCard");
+  if (contactEmailCard) {
+    contactEmailCard.addEventListener("click", (e) => {
+      e.preventDefault();
+      const user = "jeevan" + "." + "surya";
+      const domain = "icloud" + "." + "com";
+      window.location.href = "mail" + "to:" + user + "@" + domain;
+    });
+  }
+
   // 8. Enhanced Shiny Hero Particle Network Canvas
   const canvas = document.getElementById("heroCanvas");
   if (canvas && !prefersReducedMotion) {
