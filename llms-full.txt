@@ -1,16 +1,18 @@
 # Jeevan Surya — Full Professional Dossier (llms-full.txt)
 
 Canonical URL: https://jeevansurya-s.github.io/
-Last Updated: 2026-12-18
+Last Updated: 2026-12-21
+
+> Jeevan Surya is a Senior Associate in Journal Administration at TNQTech (legal entity: TNQ Tech Private Limited; parent: Lumina Datamatics Limited), Chennai, with 5+ years of STM publishing operations experience since September 2021. He administers 35+ Elsevier STM journals: 50+ manuscripts a day (1,000+ monthly) within 1-2 day SLAs, auditing 35-40 metadata and structural fields per manuscript in Elsevier PTS, managing proof corrections in Proof Central, and owning embargo, release-hold and license compliance. He is Senior Administrator on an 8-member account and operational backup to the Team Lead and Manager. Recognition: Star Performer Award (May 2023, #1 Associate) and Long Service Award (5 years, Dec 2026). Education: BCA, Computer Science, and MBA (Business Administration, pursuing 2026-2028), both Madurai Kamaraj University. Open to Journal Manager and Publishing Operations roles (Remote, Hybrid or Onsite). Portfolio: https://jeevansurya-s.github.io/
 
 ## Identity
 - **Full Name:** Jeevan Surya (alternate name: Jeevan Surya S)
-- **Current Title:** Senior Associate – Journal Administration
-- **Current Employer:** TNQ Technologies (TNQTech — A Lumina Datamatics Company), https://tnq.co.in
-- **Total Experience:** 5+ years in STM academic publishing operations (September 2021 – Present)
-- **Location / Shift:** Tamil Nadu, India (Madurai base / Chennai HQ alignment); 2.5+ years UK/US shift alignment
-- **Availability:** Open to Journal Manager and Publishing Operations roles in Chennai (Remote, Hybrid, Onsite)
-- **Languages:** English (Fluent — Oral & Written), Tamil (Native)
+- **Current Title:** Senior Associate - Journal Administration
+- **Current Employer:** TNQTech, A Lumina Datamatics Company (legal entity: TNQ Tech Private Limited; parent organization: Lumina Datamatics Limited), https://tnq.co.in
+- **Total Experience:** 5+ years in STM publishing operations (September 2021 - Present)
+- **Location / Shift:** Chennai, Tamil Nadu, India; 2.5+ years UK/US-aligned night shifts
+- **Availability:** Open to Journal Manager and Publishing Operations roles in Chennai (Remote, Hybrid or Onsite)
+- **Languages:** English (Fluent - Oral & Written), Tamil (Native)
 
 ## Verified Contact & Profiles
 - **Portfolio Website:** https://jeevansurya-s.github.io/
@@ -21,64 +23,76 @@ Last Updated: 2026-12-18
 - **Email:** jeevan.surya@icloud.com
 - **Resume PDF:** https://jeevansurya-s.github.io/assets/docs/Jeevan_Surya_Resume.pdf
 
-## Executive Summary
-Jeevan Surya is a Senior Associate in Journal Administration at TNQ Technologies (TNQTech — A Lumina Datamatics Company) with over 5 years of continuous experience in STM academic publishing operations. He independently oversees end-to-end production administration and metadata coverage for 35+ Elsevier STM journals, processing 50+ daily manuscripts (1,000+ monthly throughput) within strict 1–2 day live turnaround SLAs. His core strengths span Elsevier PTS (Production Tracking System), Elsevier EW Site, Proof Central (PC), Journal Style Sheets (JSS), XML order generation, 35–40 field live metadata auditing (1–2 day SLA), 60-minute internal metadata edit/update turnarounds on previously closed tasks, embargo and release-hold enforcement, license/copyright compliance, APC waiver and Open Access (OAF) support, and direct UK/US stakeholder communications.
-
 ## Key Operational Metrics
 | Metric | Value | Notes |
 | --- | --- | --- |
-| STM Journal Portfolio | 35+ Elsevier journals | End-to-End Metadata Coverage (raw manuscript/title-page verification & XML order triggers) |
-| Daily Manuscript Volume | 50+ manuscripts/day | 1,000+ monthly throughput |
-| Live Turnaround SLA | 1–2 days | Live daily manuscript processing (35–40 metadata & structural fields verified) |
-| Internal Task SLA | 60 minutes | Applies exclusively to internal metadata edit/update requests on previously closed/completed tasks |
-| Account Seniority | 8-member flagship account | Within a 25–30 member operations delivery unit |
-| Cut-Off Login Audits | 8 individual team member logins/accounts | Audited ahead of UK/European cut-offs (4:30 AM IST); pending tasks completed same-day, follow-ups next day |
-| Shift Alignment | 2.5+ years | UK/US international shift coverage |
+| STM Journal Portfolio | 35+ Elsevier journals | End-to-end metadata coverage, raw manuscript verification & XML triggers |
+| Daily Manuscript Volume | 50+ manuscripts a day | 1,000+ monthly throughput |
+| Turnaround SLA | 1-2 days | 35-40 metadata fields verified per live manuscript |
+| Internal Task SLA | 60 minutes | Internal requests on completed or closed tasks only |
+| Account Seniority | 8-member account | Within a 25-30 person delivery unit; backup to Team Lead and Manager |
+| Cut-Off Login Audits | All 8 team logins | Audited ahead of UK/European cut-offs (4:30 AM IST); pending tasks completed same day, follow-up queries next day |
+| Shift Alignment | 2.5+ years | UK/US-aligned night shifts |
 | Tenure | 5+ years | Continuous since September 2021 |
 
 ## Core Capabilities
-1. **Portfolio & SLA Management:** End-to-end STM journal operations across 35+ Elsevier journals using Elsevier PTS, EW Site, and Journal Style Sheets (JSS), handling 50+ daily manuscripts (1,000+ monthly) with end-to-end metadata coverage inside 1–2 day SLAs.
-2. **Author & Editor Proof Corrections (Proof Central):** Dedicated proof handling through Proof Central (PC) — monitoring direct author and editor submissions inside Proof Central and directly incorporating corrections received via email on their behalf.
-3. **Metadata Audit & XML Order Triggers (Live PTS & XML):** Auditing and updating 35–40 metadata and structural fields per manuscript in Elsevier PTS for new/live on-due tasks within a 1–2 day SLA, verifying raw manuscripts and title pages, and triggering XML order generation for QC pass.
-4. **60-Minute Internal Request Turnaround (Post-Completion Only):** Fulfilling internal metadata edit/update requests involving pagination, graphics, copyediting, language editing, QC, and XML updates within a 60-minute (1-hour) SLA — strictly for internal requests raised on already completed/closed tasks, not live on-due manuscripts.
-5. **Stakeholder, Compliance & Release Control:** Coordinating with UK/US Journal Managers, editors, and authors on editorial queries, missing assets, invoices, APC waivers, member discounts, privacy removals, copyright/color-artwork fee letters, embargo enforcement, release-hold verifications, and license compliance prior to production release.
-6. **Login Audits, Team Backup & Escalations:** Senior Administrator on an 8-member flagship account (25–30 person delivery unit) and backup to Team Lead and Manager — mentoring new joiners, approving live tasks, monitoring and auditing all 8 individual team member logins/accounts ahead of UK/EU cut-offs (4:30 AM IST), completing pending tasks same-day with next-day follow-up queries, sending daily EOD status reports, and resolving production bottlenecks and post-publication escalations directly through Authors, Journal Managers (JMs), Research Support, Open Access (OAF) teams, and relevant internal teams.
+1. **Portfolio & SLA Management:** Manage end-to-end STM journal operations across 35+ Elsevier journals, handling 50+ daily manuscripts (1,000+ monthly) inside strict 1-2 day SLAs using Elsevier PTS, EW Site, and Journal Style Sheets (JSS).
+2. **Author & Editor Proof Corrections (Proof Central):** Handle author and editor proof corrections through Proof Central (PC), both monitoring direct author and editor submissions and incorporating corrections received by email on their behalf.
+3. **Metadata Audit & XML Order Triggers (Live PTS & XML):** Audit and update 35-40 metadata and structural fields per manuscript in Elsevier PTS for live tasks within a 1-2 day SLA, verifying raw manuscripts and title pages and triggering XML order generation for QC.
+4. **60-Minute Internal Request Turnaround (Post-Completion):** Deliver a 60-minute turnaround on internal requests involving pagination, graphics, copyediting, language editing, QC, and XML updates, applied exclusively to requests raised on completed or closed tasks, not live manuscripts.
+5. **Stakeholder, Compliance & Release Control:** Coordinate with UK/US Journal Managers, editors, and authors on editorial queries, missing assets, invoices, APC waivers, member discounts, privacy removals, copyright and color-fee letters, embargo enforcement, release-hold verifications, and license compliance prior to release.
+6. **Login Audits, Team Backup & Escalations:** Senior Administrator on an 8-member account (25-30 person delivery unit), auditing all 8 team logins ahead of UK/European cut-offs to complete pending tasks the same day and raise follow-up queries the next day. Resolve bottlenecks and post-publication escalations directly with authors, Journal Managers (JMs), Research Support, Open Access (OAF) teams, and relevant internal teams.
 
-## Platforms, Systems & Tools
+## Platforms & Competencies
 - **Publishing & Workflow Systems:** Elsevier PTS (Production Tracking System), Elsevier EW Site, Proof Central (PC), Journal Style Sheets (JSS), XML Order Generation, STM Journal Workflows, Metadata & Structural Auditing
-- **Operations, Reporting & Compliance:** SLA & Login Audit Governance, Daily EOD & Status Reporting, Embargo & Release-Hold Control, License & Copyright Compliance, Business Continuity Operations, Microsoft Excel, Microsoft Word, Microsoft PowerPoint, Adobe Acrobat, Zoho Mail & Gmail
-- **Stakeholder & Leadership:** Stakeholder Management (UK / US), Author & Editor Customer Service, Proof Central & Email Correction Review, APC Waiver, OAF & Invoice Support, Team Mentoring & Live Task Approval, Cross-Channel Escalation Handling
+- **Operations, Reporting & Compliance:** SLA & Login Audit Governance, Daily EOD & Status Reporting, Embargo & Release-Hold Control, License & Copyright Compliance, Business Continuity Operations, Microsoft Excel, Word & PowerPoint, Adobe Acrobat
+- **Stakeholder & People Leadership:** Stakeholder Management (UK / US), Author & Editor Customer Service, Proof Central & Email Correction Review, APC Waiver, OAF & Invoice Support, Team Mentoring & Live Task Approval, Cross-Channel Escalation Handling
 
 ## Career Progression
-### Senior Associate – Journal Administration (Jan 2024 – Present)
-**TNQ Technologies (TNQTech — A Lumina Datamatics Company), Chennai**
-- Own end-to-end administration across 35+ Elsevier STM journals (50+ daily manuscripts, 1,000+ monthly) within 1–2 day SLAs, covering raw manuscript/title-page verification and XML order triggering for QC pass.
-- Serve as Senior Administrator on an 8-member account (25–30 person delivery unit) and operational backup to the Team Lead and Manager, approving live tasks and mentoring new joiners.
-- Monitor and audit all 8 individual team member logins/accounts ahead of UK/European cut-offs (4:30 AM IST) to verify every on-due task is completed; complete any pending or leftover tasks same-day to guarantee delivery and raise follow-up queries to the respective team members the next day, alongside daily EOD status reports across 2.5+ years of UK/US shift alignment.
-- Drive embargo, release-hold, and license compliance decisions while resolving production bottlenecks and post-publication escalations directly through Authors, Journal Managers (JMs), Research Support, Open Access (OAF) teams, and relevant internal teams.
-- Selected for core alternate-hub business continuity deployment to TNQTech's Coimbatore facility during an infrastructure disruption to protect client delivery schedules.
+### Senior Associate - Journal Administration (Jan 2024 - Present)
+**TNQ Technologies (TNQTech - A Lumina Datamatics Company), Chennai**
+- Own end-to-end administration across 35+ Elsevier STM journals (50+ daily manuscripts, 1,000+ monthly) within 1-2 day SLAs, covering raw manuscript and title-page verification and XML order triggering for QC.
+- Serve as Senior Administrator on an 8-member account (25-30 person delivery unit) and operational backup to the Team Lead and Manager, approving live tasks and mentoring new joiners.
+- Audit all 8 team logins ahead of UK/European cut-offs (4:30 AM IST) to verify every due task is complete; complete pending tasks the same day, raise follow-up queries the next day, and send daily EOD status reports across 2.5+ years of UK/US shift alignment.
+- Drive embargo, release-hold, and license compliance decisions while resolving production bottlenecks, color-charge escalations, and post-publication escalations with authors, Journal Managers (JMs), Research Support, Open Access (OAF) teams, and relevant internal teams.
+- Selected for alternate-hub business continuity deployment to TNQTech's Coimbatore facility during an infrastructure disruption to protect client delivery schedules.
 
-### Associate – Journal Administration (Apr 2022 – Dec 2023)
+### Associate - Journal Administration (Apr 2022 - Dec 2023)
 **TNQ Technologies (TNQTech), Chennai**
 - Processed manuscript intake and metadata administration in Elsevier PTS and EW Site in line with Journal Style Sheets (JSS).
-- Audited 35–40 metadata and structural fields per live on-due manuscript within 1–2 day SLAs, including titles, author affiliations, issue mapping, embargo dates, and license terms.
+- Audited 35-40 metadata and structural fields per live manuscript within 1-2 day SLAs, including titles, author affiliations, issue mapping, embargo dates, and license terms.
 - Verified color graphics counts and pricing per journal policy; inspected figures, tables, and supplementary files before production release.
 
-### Trainee – Journal Administration (Sep 2021 – Mar 2022)
+### Trainee - Journal Administration (Sep 2021 - Mar 2022)
 **TNQ Technologies (TNQTech), Chennai**
 - Completed intensive onboarding in STM publishing workflows, Elsevier PTS, EW Site, and Journal Style Sheets (JSS), transitioning ahead of schedule into full production ownership.
 
 ## Awards & Recognition
 - **Long Service Award (5 Years, Dec 2026):** TNQTech (A Lumina Datamatics Company). Recognized for completing 5 years of dedicated service (milestone completed 22-Sep-2026) in STM journal administration, consistent SLA delivery, and account leadership.
-- **Star Performer Award — #1 Associate (May 2023):** TNQ Technologies (TNQTech). Ranked #1 Associate across the Elsevier journal administration account for quality accuracy and SLA productivity.
+- **Star Performer Award (#1 Associate, May 2023):** TNQ Technologies (TNQTech). Ranked #1 Associate across the team for quality accuracy and SLA productivity.
 
 ## Education
-- **Master of Business Administration (Business Administration) — Pursuing | Apr 2026 – Apr 2028**
+- **Master of Business Administration (MBA) - Business Administration — Pursuing (Apr 2026 - Apr 2028)**
   Madurai Kamaraj University, Centre for Distance and Online Education (CDOE)
-  Focus: Operations management, process optimization, stakeholder governance, and organizational leadership.
-- **Bachelor of Computer Applications, Computer Science — Completed (Jun 2018 – May 2021)**
+- **Bachelor of Computer Applications, Computer Science — Completed (Jun 2018 - May 2021)**
   Madurai Kamaraj University
-  Focus: Structured data, XML workflows, database systems, and digital publishing tools.
+  Technical foundation in structured data, XML workflows, database systems, and digital publishing tools.
 
 ## Target Role Readiness
-Direct daily partnership with UK and US Journal Managers inside Elsevier PTS provides immediate readiness for publisher-side Journal Manager and Publishing Operations roles in Chennai (Remote, Hybrid, Onsite), covering external editor/society relationship management, schedule forecasting, and continuous process improvement.
+Direct daily partnership with UK and US Journal Managers inside Elsevier PTS provides a production-side foundation for publisher-side Journal Management and Publishing Operations roles (Remote, Hybrid or Onsite).
+
+## Frequently Asked Questions
+### Is Jeevan ready to step up from vendor-side production to a Journal Manager role?
+For 5+ years he has worked on the production side of the Journal Manager relationship: daily contact with UK/US Journal Managers, intake compliance decisions, and escalations with Research Support and Open Access teams. A publisher-side role adds ownership of editor and society relationships and schedules; he brings the production knowledge that makes those conversations accurate.
+
+### How does he handle UK/US time zones and night shifts?
+For 2.5+ years he has worked UK/US-aligned night shifts. Ahead of UK/European cut-offs (4:30 AM IST) he audits all 8 team logins, completes pending tasks the same day, raises follow-up queries the next day, and sends daily end-of-day status reports to management.
+
+### How does he handle escalations under tight SLAs?
+He resolves color-charge, production, and post-publication escalations directly with authors, Journal Managers, Research Support, Open Access, and internal teams, within 1-2 day SLAs for live manuscripts and a 60-minute turnaround for internal requests on closed tasks.
+
+### Is his experience limited to Elsevier?
+His platform depth is Elsevier-specific: PTS, EW Site, and Proof Central across 35+ journals. The underlying disciplines (metadata audit, embargo and license control, SLA tracking, and author support) apply across publishers.
+
+### How can I contact him?
+Use the Email, LinkedIn, or WhatsApp buttons, or the profile links, in the Connect section on https://jeevansurya-s.github.io/#contact to message him directly.

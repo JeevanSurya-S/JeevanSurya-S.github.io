@@ -11,6 +11,9 @@ Allow: /
 User-agent: Googlebot-Image
 Allow: /
 
+User-agent: GoogleOther
+Allow: /
+
 User-agent: Bingbot
 Allow: /
 
@@ -45,6 +48,9 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Claude-Web
+Allow: /
+
 User-agent: Claude-SearchBot
 Allow: /
 
@@ -54,7 +60,16 @@ Allow: /
 User-agent: Amazonbot
 Allow: /
 
+User-agent: Amzn-SearchBot
+Allow: /
+
 User-agent: meta-externalagent
+Allow: /
+
+User-agent: meta-externalfetcher
+Allow: /
+
+User-agent: MistralAI-Index
 Allow: /
 
 # Sitemap & LLM Context Discovery

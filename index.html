@@ -1,13 +1,27 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
+  <!-- Theme Bootstrap (prevents flash before first paint; syncs theme-color immediately) -->
+  <script>
+    (function () {
+      var theme = "light";
+      try {
+        var saved = localStorage.getItem("js-portfolio-theme");
+        theme = saved === "dark" ? "dark" : "light";
+      } catch (e) {}
+      document.documentElement.setAttribute("data-theme", theme);
+      var meta = document.getElementById("themeColorMeta");
+      if (meta) meta.setAttribute("content", theme === "dark" ? "#0B0F1A" : "#F7F1E6");
+    })();
+  </script>
+
   <!-- Primary SEO -->
-  <title>Jeevan Surya | Senior Associate – Journal Administration &amp; STM Publishing Operations</title>
-  <meta name="description" content="Official portfolio of Jeevan Surya, Senior Associate in Journal Administration at TNQTech (TNQ Technologies). 5+ years managing 35+ Elsevier STM journals, 50+ daily manuscripts (1,000+ monthly), Elsevier PTS, EW Site &amp; Proof Central workflows, XML order generation, 1–2 day live SLAs, and 60-minute post-completion internal task SLAs. Open to Journal Manager &amp; Publishing Operations roles in Chennai (Remote, Hybrid, Onsite)." />
+  <title>Jeevan Surya | Senior Associate – Journal Administration</title>
+  <meta name="description" content="STM journal administration across 35+ Elsevier journals at TNQTech (Chennai): 50+ daily manuscripts, 1-2 day SLAs, and Proof Central operations." />
   <meta name="keywords" content="Jeevan Surya, Jeevan Surya S, Senior Associate Journal Administration, Journal Manager, STM Publishing Operations, Academic Publishing Operations, TNQTech, TNQ Technologies, Lumina Datamatics, Elsevier PTS, Elsevier EW Site, Proof Central, Journal Style Sheets, XML Order Generation, Rights and Licensing, APC Waiver, OAF, Embargo Control, SLA Governance, Chennai Remote Hybrid Onsite" />
   <meta name="author" content="Jeevan Surya" />
   <meta name="creator" content="Jeevan Surya" />
@@ -17,8 +31,8 @@
   <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="format-detection" content="telephone=no" />
-  <meta name="color-scheme" content="dark" />
-  <meta name="theme-color" content="#06080d" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" id="themeColorMeta" content="#F7F1E6" />
   <meta name="rating" content="general" />
 
   <!-- Geographic / Regional Relevance (GEO) -->
@@ -26,8 +40,9 @@
   <meta name="geo.placename" content="Chennai, Tamil Nadu, India" />
   <meta name="language" content="English" />
 
-  <!-- Google Search Console Verification -->
+  <!-- Google Search Console & Bing Webmaster Verification -->
   <meta name="google-site-verification" content="sR3gOQSC3pnezs7-Avdg9xdSRqfrzDc4e3kahzLZ2Oc" />
+  <!-- <meta name="msvalidate.01" content="PASTE_BING_TOKEN_HERE"> -->
 
   <!-- Canonical, Discovery & Verified Identity Links -->
   <link rel="canonical" href="https://jeevansurya-s.github.io/" />
@@ -45,30 +60,29 @@
   <meta property="og:type" content="profile" />
   <meta property="profile:first_name" content="Jeevan" />
   <meta property="profile:last_name" content="Surya" />
-  <meta property="og:title" content="Jeevan Surya | STM Journal Operations &amp; Publishing Administration" />
-  <meta property="og:description" content="5+ years managing end-to-end STM journal workflows across 35+ Elsevier journals at TNQTech, handling 50+ daily manuscripts (1,000+ monthly), Proof Central corrections, metadata audits, XML order triggers, and 1–2 day SLAs. Open to Chennai (Remote, Hybrid, Onsite) roles." />
+  <meta property="og:title" content="Jeevan Surya | Senior Associate – Journal Administration" />
+  <meta property="og:description" content="STM journal administration across 35+ Elsevier journals at TNQTech (Chennai): 50+ daily manuscripts, 1-2 day SLAs, and Proof Central operations." />
   <meta property="og:url" content="https://jeevansurya-s.github.io/" />
-  <meta property="og:image" content="https://jeevansurya-s.github.io/jeevan-surya-linkedin-thumbnail-hd.png" />
-  <meta property="og:image:secure_url" content="https://jeevansurya-s.github.io/jeevan-surya-linkedin-thumbnail-hd.png" />
+  <meta property="og:image" content="https://jeevansurya-s.github.io/assets/img/og-card.png" />
   <meta property="og:image:type" content="image/png" />
-  <meta property="og:image:width" content="2400" />
-  <meta property="og:image:height" content="1254" />
-  <meta property="og:image:alt" content="Jeevan Surya, Senior Associate in Journal Administration at TNQTech" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Jeevan Surya — Senior Associate | Journal Administration, TNQTech (Chennai)" />
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Jeevan Surya | STM Journal Operations &amp; Publishing Administration" />
-  <meta name="twitter:description" content="5+ years managing 35+ Elsevier STM journals, Elsevier PTS, EW Site &amp; Proof Central workflows, XML triggers, 1–2 day live SLAs, and 60-minute closed-task internal SLAs at TNQTech. Open to Chennai (Remote, Hybrid, Onsite) roles." />
-  <meta name="twitter:image" content="https://jeevansurya-s.github.io/jeevan-surya-linkedin-thumbnail-hd.png" />
-  <meta name="twitter:image:alt" content="Jeevan Surya, Senior Associate in Journal Administration at TNQTech" />
+  <meta name="twitter:title" content="Jeevan Surya | Senior Associate – Journal Administration" />
+  <meta name="twitter:description" content="STM journal administration across 35+ Elsevier journals at TNQTech (Chennai): 50+ daily manuscripts, 1-2 day SLAs, and Proof Central operations." />
+  <meta name="twitter:image" content="https://jeevansurya-s.github.io/assets/img/og-card.png" />
+  <meta name="twitter:image:alt" content="Jeevan Surya — Senior Associate | Journal Administration, TNQTech (Chennai)" />
 
   <!-- Inline SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2306080d'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%2338bdf8' stroke-opacity='0.45' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f8fafc' font-family='system-ui,-apple-system,sans-serif' font-weight='700' font-size='26'%3EJS%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090B10'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23D4A853' stroke-opacity='0.65' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23F8FAFC' font-family='system-ui,-apple-system,sans-serif' font-weight='700' font-size='26'%3EJS%3C/text%3E%3C/svg%3E" />
 
-  <!-- Typography: Inter & JetBrains Mono -->
+  <!-- Typography: Plus Jakarta Sans, Inter & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="assets/css/style.css" />
 
@@ -111,11 +125,11 @@
         "@type": "ProfilePage",
         "@id": "https://jeevansurya-s.github.io/#profilepage",
         "url": "https://jeevansurya-s.github.io/",
-        "name": "Jeevan Surya | Senior Associate – Journal Administration & STM Publishing Operations",
-        "description": "Official portfolio of Jeevan Surya, Senior Associate in Journal Administration at TNQTech (TNQ Technologies), managing 35+ Elsevier STM journals, Elsevier PTS workflows, metadata audits, and SLA governance.",
+        "name": "Jeevan Surya | Senior Associate – Journal Administration",
+        "description": "STM journal administration across 35+ Elsevier journals at TNQTech (Chennai): 50+ daily manuscripts, 1-2 day SLAs, and Proof Central operations.",
         "inLanguage": "en-IN",
         "dateCreated": "2026-12-13T00:00:00+05:30",
-        "dateModified": "2026-12-18T22:20:00+05:30",
+        "dateModified": "2026-12-21",
         "isPartOf": {
           "@id": "https://jeevansurya-s.github.io/#website"
         },
@@ -124,15 +138,6 @@
         },
         "mainEntity": {
           "@id": "https://jeevansurya-s.github.io/#person"
-        },
-        "primaryImageOfPage": {
-          "@type": "ImageObject",
-          "@id": "https://jeevansurya-s.github.io/#og-image",
-          "url": "https://jeevansurya-s.github.io/jeevan-surya-linkedin-thumbnail-hd.png",
-          "contentUrl": "https://jeevansurya-s.github.io/jeevan-surya-linkedin-thumbnail-hd.png",
-          "width": 2400,
-          "height": 1254,
-          "caption": "Jeevan Surya, Senior Associate in Journal Administration at TNQTech"
         },
         "speakable": {
           "@type": "SpeakableSpecification",
@@ -153,37 +158,30 @@
           "Jeevan Surya S"
         ],
         "jobTitle": "Senior Associate - Journal Administration",
-        "description": "STM academic publishing operations specialist with over 5 years of experience at TNQTech (TNQ Technologies — A Lumina Datamatics Company), managing 35+ Elsevier journals, 50+ daily manuscripts (1,000+ monthly), Elsevier PTS, EW Site & Proof Central workflows, XML order generation, 35–40 field metadata audits within 1–2 day live SLAs, 60-minute post-completion internal task SLAs, embargo and release-hold compliance, and UK/US stakeholder communications.",
+        "description": "Jeevan Surya is a Senior Associate in Journal Administration at TNQ Technologies (TNQTech, a Lumina Datamatics company), Chennai, with 5+ years of STM publishing operations experience since September 2021. He administers 35+ Elsevier STM journals: 50+ manuscripts a day (1,000+ monthly) within 1-2 day SLAs, auditing 35-40 metadata and structural fields per manuscript in Elsevier PTS, managing proof corrections in Proof Central, and owning embargo, release-hold and license compliance. He is Senior Administrator on an 8-member account and operational backup to the Team Lead and Manager. Recognition: Star Performer Award (May 2023, #1 Associate) and Long Service Award (5 years, Dec 2026). Education: BCA, Computer Science, and MBA (Business Administration, pursuing 2026-2028), both Madurai Kamaraj University. Open to Journal Manager and Publishing Operations roles (Remote, Hybrid or Onsite). Portfolio: https://jeevansurya-s.github.io",
         "url": "https://jeevansurya-s.github.io/",
         "mainEntityOfPage": {
           "@id": "https://jeevansurya-s.github.io/#profilepage"
         },
         "email": "mailto:jeevan.surya@icloud.com",
-        "image": {
-          "@type": "ImageObject",
-          "@id": "https://jeevansurya-s.github.io/#portrait",
-          "url": "https://jeevansurya-s.github.io/jeevan-surya.png",
-          "contentUrl": "https://jeevansurya-s.github.io/jeevan-surya.png",
-          "caption": "Jeevan Surya, Senior Associate in Journal Administration at TNQTech"
-        },
         "worksFor": {
           "@type": "Organization",
-          "name": "TNQ Technologies (TNQTech)",
+          "name": "TNQTech",
+          "legalName": "TNQ Tech Private Limited",
           "alternateName": [
-            "TNQTech",
             "TNQ Technologies",
-            "TNQTech - Operations"
+            "TNQTech - A Lumina Datamatics Company"
           ],
           "url": "https://tnq.co.in",
           "parentOrganization": {
             "@type": "Organization",
-            "name": "Lumina Datamatics"
+            "name": "Lumina Datamatics Limited"
           }
         },
         "hasOccupation": {
           "@type": "Occupation",
           "name": "Senior Associate - Journal Administration",
-          "description": "End-to-end STM academic journal administration covering Elsevier PTS, EW Site, and Proof Central (PC) workflows, 35–40 field live metadata auditing and XML order generation within 1–2 day SLAs, 60-minute internal metadata updates on closed tasks, rights and license compliance, author and editor query resolution, embargo enforcement, and 8-login UK/European shift cut-off audits.",
+          "description": "End-to-end STM academic journal administration covering Elsevier PTS, EW Site, and Proof Central (PC) workflows, 35-40 field live metadata auditing and XML order generation within 1-2 day SLAs, 60-minute turnaround on internal requests for completed or closed tasks only, rights and license compliance, author and editor query resolution, embargo enforcement, and auditing all 8 team logins ahead of UK/European cut-offs (4:30 AM IST).",
           "occupationLocation": {
             "@type": "City",
             "name": "Chennai"
@@ -197,18 +195,26 @@
           "Academic Publishing Workflows",
           "Elsevier PTS (Production Tracking System)",
           "Elsevier EW Site",
-          "Proof Central (PC)",
-          "Journal Style Sheets (JSS)",
+          "Metadata & Structural Auditing",
+          "STM Journal Workflows",
           "XML Order Generation",
-          "Metadata and Structural Auditing",
-          "Rights and Licensing Workflows",
-          "Copyright and Color-Artwork Fee Validation",
-          "Embargo and Release-Hold Control",
-          "Open Access (OAF) and APC Waiver Workflows",
-          "Author and Editor Stakeholder Management",
-          "SLA and Login Audit Governance",
-          "Daily EOD and Status Reporting",
-          "Business Continuity Operations"
+          "Journal Style Sheets (JSS)",
+          "Proof Central (PC)",
+          "Elsevier EW Site",
+          "Elsevier PTS (Production Tracking System)",
+          "Adobe Acrobat",
+          "Microsoft Excel, Word & PowerPoint",
+          "Business Continuity Operations",
+          "License & Copyright Compliance",
+          "Embargo & Release-Hold Control",
+          "Daily EOD & Status Reporting",
+          "SLA & Login Audit Governance",
+          "Stakeholder Management (UK / US)",
+          "Author & Editor Customer Service",
+          "Proof Central & Email Correction Review",
+          "APC Waiver, OAF & Invoice Support",
+          "Team Mentoring & Live Task Approval",
+          "Cross-Channel Escalation Handling"
         ],
         "knowsLanguage": [
           {
@@ -223,8 +229,8 @@
           }
         ],
         "award": [
-          "Long Service Award (5 Years) (TNQTech, Dec 2026)",
-          "Star Performer Award — #1 Associate (TNQ Technologies / TNQTech, May 2023)"
+          "Long Service Award (5 Years) (TNQTech, Dec 2026; milestone completed 22-Sep-2026)",
+          "Star Performer Award (#1 Associate) (TNQ Technologies / TNQTech, May 2023)"
         ],
         "sameAs": [
           "https://www.linkedin.com/in/jeevan-surya-s",
@@ -233,12 +239,9 @@
         ],
         "address": {
           "@type": "PostalAddress",
+          "addressLocality": "Chennai",
           "addressRegion": "Tamil Nadu",
           "addressCountry": "IN"
-        },
-        "homeLocation": {
-          "@type": "Place",
-          "name": "Madurai, Tamil Nadu, India"
         },
         "workLocation": {
           "@type": "Place",
@@ -269,7 +272,7 @@
         "hasCredential": [
           {
             "@type": "EducationalOccupationalCredential",
-            "name": "Master of Business Administration (Business Administration) — Pursuing | Apr 2026 – Apr 2028",
+            "name": "Master of Business Administration (MBA) - Business Administration (Pursuing, Apr 2026 - Apr 2028)",
             "credentialCategory": "degree",
             "recognizedBy": {
               "@type": "CollegeOrUniversity",
@@ -278,7 +281,7 @@
           },
           {
             "@type": "EducationalOccupationalCredential",
-            "name": "Bachelor of Computer Applications, Computer Science (Jun 2018 – May 2021)",
+            "name": "Bachelor of Computer Applications, Computer Science (Jun 2018 - May 2021)",
             "credentialCategory": "degree",
             "recognizedBy": {
               "@type": "CollegeOrUniversity",
@@ -288,7 +291,7 @@
         ],
         "seeks": {
           "@type": "Demand",
-          "name": "Journal Manager and Publishing Operations roles in Chennai (Remote, Hybrid, Onsite)",
+          "name": "Journal Manager and Publishing Operations roles in Chennai (Remote, Hybrid or Onsite)",
           "areaServed": {
             "@type": "City",
             "name": "Chennai"
@@ -302,50 +305,42 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Who is Jeevan Surya?",
+            "name": "Is Jeevan ready to step up from vendor-side production to a Journal Manager role?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Jeevan Surya (also known as Jeevan Surya S) is a Senior Associate in Journal Administration at TNQ Technologies (TNQTech — A Lumina Datamatics Company). With 5+ years of continuous STM academic publishing experience since September 2021, he manages 35+ Elsevier STM journals, stakeholder communications, metadata compliance, and SLA-governed production workflows."
+              "text": "For 5+ years he has worked on the production side of the Journal Manager relationship: daily contact with UK/US Journal Managers, intake compliance decisions, and escalations with Research Support and Open Access teams. A publisher-side role adds ownership of editor and society relationships and schedules; he brings the production knowledge that makes those conversations accurate."
             }
           },
           {
             "@type": "Question",
-            "name": "Which publishing platforms and workflow systems does Jeevan Surya specialize in?",
+            "name": "How does he handle UK/US time zones and night shifts?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Jeevan Surya works daily inside Elsevier PTS (Production Tracking System), Elsevier EW Site, Journal Style Sheets (JSS), XML order generation workflows, online proofing portals, and enterprise ticketing tools. He also uses Microsoft Excel, Word, PowerPoint, and Adobe Acrobat for reporting, proof checks, and operational documentation."
+              "text": "For 2.5+ years he has worked UK/US-aligned night shifts. Ahead of UK/European cut-offs (4:30 AM IST) he audits all 8 team logins, completes pending tasks the same day, raises follow-up queries the next day, and sends daily end-of-day status reports to management."
             }
           },
           {
             "@type": "Question",
-            "name": "What is Jeevan Surya's operational scale and SLA track record?",
+            "name": "How does he handle escalations under tight SLAs?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "He independently manages 35+ Elsevier STM journals, processing 50+ daily manuscripts (1,000+ monthly) within strict 1–2 day turnaround SLAs. He audits 35–40 metadata and structural fields per live on-due manuscript in Elsevier PTS within 1–2 day SLAs, completes internal metadata edit/update requests on previously closed tasks within 60 minutes, and manages embargo, release-hold, copyright, and APC waiver compliance."
+              "text": "He resolves color-charge, production, and post-publication escalations directly with authors, Journal Managers, Research Support, Open Access, and internal teams, within 1-2 day SLAs for live manuscripts and a 60-minute turnaround for internal requests on closed tasks."
             }
           },
           {
             "@type": "Question",
-            "name": "How has Jeevan Surya demonstrated leadership and business continuity?",
+            "name": "Is his experience limited to Elsevier?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Jeevan Surya serves as the Senior Administrator on an 8-member flagship publishing account (within a 25–30 member operations unit) and acts as operational backup to the Team Lead and Manager. Across 2.5+ years of UK/US shift alignment, he monitored and audited all 8 individual team member logins/accounts ahead of UK/European cut-offs (4:30 AM IST), completed pending tasks same-day with next-day follow-up queries, delivered daily EOD reports, mentored new joiners via live task approvals, and deployed to TNQTech's Coimbatore facility during an infrastructure disruption."
+              "text": "His platform depth is Elsevier-specific: PTS, EW Site, and Proof Central across 35+ journals. The underlying disciplines (metadata audit, embargo and license control, SLA tracking, and author support) apply across publishers."
             }
           },
           {
             "@type": "Question",
-            "name": "What awards and academic credentials does Jeevan Surya hold?",
+            "name": "How can I contact him?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "He received the Long Service Award (5 Years, Dec 2026) and the Star Performer Award (#1 Associate, May 2023) at TNQTech. He is pursuing a Master of Business Administration (Business Administration) at Madurai Kamaraj University, Centre for Distance and Online Education (CDOE) (Pursuing | Apr 2026 – Apr 2028) and holds a Bachelor of Computer Applications in Computer Science (Jun 2018 – May 2021) from Madurai Kamaraj University."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What roles and locations is Jeevan Surya currently open to?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Jeevan Surya is open to Journal Manager and Publishing Operations roles in Chennai (Remote, Hybrid, or Onsite), leveraging 5+ years of direct UK and US Journal Manager collaboration, STM workflow ownership, and process improvement experience. Reach out directly through the Email, LinkedIn, and profile links in the Connect section below."
+              "text": "Use the Email, LinkedIn, or WhatsApp buttons, or the profile links, in the Connect section below to message him directly."
             }
           }
         ]
@@ -361,9 +356,10 @@
   <!-- Top Scroll Progress Line -->
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-  <!-- Subtle Architectural Grid Backdrop -->
-  <div class="bg-grid" aria-hidden="true"></div>
+  <!-- Single Continuous Atmospheric Particle Canvas (Hero Blossom + Omnidirectional Drift) -->
+  <canvas id="dustCanvas" class="dust-canvas" aria-hidden="true"></canvas>
   <div class="bg-glow-top" aria-hidden="true"></div>
+  <div class="bg-ambient-forms" aria-hidden="true"></div>
 
   <!-- Floating Glassmorphism Navigation -->
   <header class="navbar" id="navbar">
@@ -375,7 +371,7 @@
 
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#capabilities" class="nav-link">Capabilities</a>
-        <a href="#systems" class="nav-link">Systems &amp; Skills</a>
+        <a href="#skills-reel" class="nav-link">Systems &amp; Skills</a>
         <a href="#experience" class="nav-link">Experience</a>
         <a href="#credentials" class="nav-link">Credentials</a>
         <a href="#faq" class="nav-link">FAQ</a>
@@ -395,10 +391,32 @@
       </div>
     </div>
 
+    <!-- Dedicated Right-Aligned Braided Gold Pull-Cord Theme Switch -->
+    <div class="pull-cord-anchor">
+      <button
+        type="button"
+        class="pull-cord"
+        id="themePullCord"
+        role="switch"
+        aria-checked="false"
+        aria-label="Pull cord downward to switch theme"
+        title="Pull downward to switch theme"
+      >
+        <span class="pull-cord-tooltip" id="pullCordTooltip" aria-hidden="true">Dark</span>
+        <span class="pull-cord-rig" id="pullCordRig" aria-hidden="true">
+          <span class="pull-cord-line"></span>
+          <span class="pull-cord-finial">
+            <span class="pull-cord-ring"></span>
+            <span class="pull-cord-bead"></span>
+          </span>
+        </span>
+      </button>
+    </div>
+
     <!-- Mobile Navigation Drawer -->
     <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
       <a href="#capabilities" class="mobile-link">Capabilities</a>
-      <a href="#systems" class="mobile-link">Skills</a>
+      <a href="#skills-reel" class="mobile-link">Skills</a>
       <a href="#experience" class="mobile-link">Experience</a>
       <a href="#credentials" class="mobile-link">Credentials</a>
       <a href="#faq" class="mobile-link">FAQ</a>
@@ -408,60 +426,51 @@
   </header>
 
   <main id="top">
-    <!-- HERO SECTION: Dark Enterprise + Particle Canvas + Bottom KPI Strip -->
+    <!-- HERO SECTION: Rich Non-Monochrome Backdrop + Blossom Aura + Bottom KPI Strip -->
     <section class="hero" aria-labelledby="hero-heading">
-      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
-
+      <div class="hero-bloom-aura" aria-hidden="true"></div>
       <div class="container hero-container">
         <div class="hero-content">
-          <div class="status-pill reveal-hero" style="--delay: 0.05s;">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            <span>Open to roles &middot; Chennai (Remote, Hybrid, Onsite) &middot; STM Publishing</span>
+          <div class="hero-identity hero-intro" style="--delay: 0.04s;">
+            <p class="hero-id-name">Jeevan Surya</p>
+            <p class="hero-id-role">Senior Associate | Journal Administration</p>
+            <p class="hero-id-org">TNQTech, A Lumina Datamatics Company (Chennai)</p>
           </div>
 
-          <h1 id="hero-heading" class="hero-title reveal-hero" style="--delay: 0.16s;">
-            <span class="hero-kicker hero-kicker-block">Jeevan Surya / Senior Associate, Journal Administration</span>
+          <h1 id="hero-heading" class="hero-title hero-intro" style="--delay: 0.12s;">
             <span class="hero-line-primary">STM Publishing Operations.</span>
             <span class="hero-line-secondary text-gradient">Built for Precision &amp; Scale.</span>
           </h1>
 
-          <p class="hero-subtitle reveal-hero" style="--delay: 0.3s;">
-            5+ years driving high-volume STM journal production and stakeholder communications across <strong>35+ Elsevier journals</strong> at <strong>TNQTech</strong>. Specialized in Elsevier PTS, EW Site, Proof Central, XML order triggers, author &amp; editor query resolution, metadata governance, and strict 1&ndash;2 day SLA delivery.
+          <p class="hero-subtitle hero-intro" style="--delay: 0.22s;">
+            5+ years driving high-volume STM journal production and stakeholder communications across <strong>35+ Elsevier journals</strong> at <strong>TNQTech</strong>. Specialized in Elsevier PTS, EW Site, Proof Central, XML order triggers, author and editor query resolution, metadata governance, and strict 1-2 day SLA delivery.
           </p>
         </div>
 
         <!-- Bottom KPI Telemetry Strip -->
-        <div class="kpi-strip reveal-hero" style="--delay: 0.54s;" aria-label="Key Operational Metrics">
+        <div class="kpi-strip hero-intro" style="--delay: 0.32s;" aria-label="Key Operational Metrics">
           <div class="kpi-item">
-            <div class="kpi-value">
-              <span class="counter" data-target="35">35</span><span class="kpi-accent">+</span>
-            </div>
+            <div class="kpi-value" data-counter-target="35" data-counter-suffix="+">35<span class="kpi-accent">+</span></div>
             <div class="kpi-label">Elsevier STM Journals</div>
-            <div class="kpi-meta">End-to-End Metadata Coverage &middot; raw manuscript verification &amp; XML triggers</div>
+            <div class="kpi-meta">End-to-end metadata coverage, raw manuscript verification &amp; XML triggers</div>
           </div>
 
           <div class="kpi-item">
-            <div class="kpi-value">
-              <span class="counter" data-target="50">50</span><span class="kpi-accent">+</span>
-            </div>
+            <div class="kpi-value" data-counter-target="50" data-counter-suffix="+">50<span class="kpi-accent">+</span></div>
             <div class="kpi-label">Daily Manuscripts</div>
-            <div class="kpi-meta">1,000+ Monthly Throughput</div>
+            <div class="kpi-meta">1,000+ monthly throughput</div>
           </div>
 
           <div class="kpi-item">
-            <div class="kpi-value">
-              <span>1&ndash;</span><span class="counter" data-target="2">2</span><span class="kpi-unit"> Days</span>
-            </div>
+            <div class="kpi-value" data-counter-prefix="1-" data-counter-target="2" data-counter-unit=" Days">1-2<span class="kpi-unit"> Days</span></div>
             <div class="kpi-label">Turnaround SLA</div>
-            <div class="kpi-meta">Live processing (35&ndash;40 fields verified)</div>
+            <div class="kpi-meta">35-40 metadata fields verified per live manuscript</div>
           </div>
 
           <div class="kpi-item">
-            <div class="kpi-value">
-              <span class="counter" data-target="60">60</span><span class="kpi-unit"> Minutes</span>
-            </div>
+            <div class="kpi-value" data-counter-target="60" data-counter-unit=" Minutes">60<span class="kpi-unit"> Minutes</span></div>
             <div class="kpi-label">Internal Task SLA</div>
-            <div class="kpi-meta">Post-completion metadata edits on closed tasks</div>
+            <div class="kpi-meta">Internal requests on completed tasks</div>
           </div>
         </div>
       </div>
@@ -470,175 +479,179 @@
     <!-- SECTION 1: CORE CAPABILITIES (Bento Grid) -->
     <section class="section" id="capabilities" aria-labelledby="capabilities-heading">
       <div class="container">
-        <div class="section-header reveal-up">
+        <div class="section-header">
           <span class="section-eyebrow">01 / OPERATIONAL SCOPE</span>
           <h2 id="capabilities-heading" class="section-title">
-            <span class="heading-line-solid">A Helicopter View</span>
+            <span class="heading-line-solid scrub-heading" data-scrub="heading">A Helicopter View</span>
             <span class="heading-line-gradient text-gradient">Across the Journal Publication Lifecycle</span>
           </h2>
-          <p class="section-desc">
+          <p class="section-desc" data-scrub="text">
             Bridging editorial expectations, author communications, and downstream production workflows to eliminate bottlenecks before they impact publication schedules.
           </p>
         </div>
 
         <div class="bento-grid">
-          <article class="bento-card spotlight-card reveal-up" style="--stagger: 0;">
+          <article class="bento-card spotlight-card">
             <div class="card-top">
               <span class="card-index">01</span>
               <span class="card-tag">SLA &amp; PORTFOLIO</span>
             </div>
             <h3>Portfolio &amp; SLA Management</h3>
-            <p>
-              Manage end-to-end STM journal operations across <strong>35+ Elsevier journals</strong>, handling <strong>50+ daily manuscripts</strong> (<strong>1,000+ monthly</strong>) with end-to-end metadata coverage inside strict 1&ndash;2 day SLAs using Elsevier PTS, EW Site, and Journal Style Sheets (JSS).
+            <p data-scrub="text">
+              Manage end-to-end STM journal operations across <strong>35+ Elsevier journals</strong>, handling <strong>50+ daily manuscripts</strong> (<strong>1,000+ monthly</strong>) inside strict 1-2 day SLAs using Elsevier PTS, EW Site, and Journal Style Sheets (JSS).
             </p>
           </article>
 
-          <article class="bento-card spotlight-card reveal-up" style="--stagger: 1;">
+          <article class="bento-card spotlight-card">
             <div class="card-top">
               <span class="card-index">02</span>
               <span class="card-tag">PROOF CENTRAL</span>
             </div>
             <h3>Author &amp; Editor Proof Corrections</h3>
-            <p>
-              Handle author and editor proof corrections through <strong>Proof Central (PC)</strong>&mdash;both monitoring direct author and editor submissions inside Proof Central and directly incorporating corrections received via email on their behalf.
+            <p data-scrub="text">
+              Handle author and editor proof corrections through <strong>Proof Central (PC)</strong>, both monitoring direct author and editor submissions and incorporating corrections received by email on their behalf.
             </p>
           </article>
 
-          <article class="bento-card spotlight-card reveal-up" style="--stagger: 2;">
+          <article class="bento-card spotlight-card">
             <div class="card-top">
               <span class="card-index">03</span>
               <span class="card-tag">LIVE PTS &amp; XML</span>
             </div>
             <h3>Metadata Audit &amp; XML Order Triggers</h3>
-            <p>
-              Audit and update <strong>35&ndash;40 metadata and structural fields</strong> per manuscript in Elsevier PTS for <strong>new/live on-due tasks</strong> within a <strong>1&ndash;2 day SLA</strong>, verifying raw manuscripts and title pages and triggering <strong>XML order generation</strong> for QC pass.
+            <p data-scrub="text">
+              Audit and update <strong>35-40 metadata and structural fields</strong> per manuscript in Elsevier PTS for live tasks within a <strong>1-2 day SLA</strong>, verifying raw manuscripts and title pages and triggering <strong>XML order generation</strong> for QC.
             </p>
           </article>
 
-          <article class="bento-card spotlight-card reveal-up" style="--stagger: 3;">
+          <article class="bento-card spotlight-card">
             <div class="card-top">
               <span class="card-index">04</span>
               <span class="card-tag">POST-COMPLETION</span>
             </div>
             <h3>60-Minute Internal Request Turnaround</h3>
-            <p>
-              Deliver a <strong>60-minute (1-hour) turnaround</strong> for internal requests involving pagination, graphics, copyediting, language editing, QC, and XML updates&mdash;applying <strong>exclusively to internal requests raised on already completed/closed tasks</strong>, not live on-due manuscripts.
+            <p data-scrub="text">
+              Deliver a <strong>60-minute turnaround</strong> on internal requests involving pagination, graphics, copyediting, language editing, QC, and XML updates, applied exclusively to requests raised on completed or closed tasks, not live manuscripts.
             </p>
           </article>
 
-          <article class="bento-card spotlight-card reveal-up" style="--stagger: 4;">
+          <article class="bento-card spotlight-card">
             <div class="card-top">
               <span class="card-index">05</span>
               <span class="card-tag">GOVERNANCE &amp; CARE</span>
             </div>
             <h3>Stakeholder, Compliance &amp; Release Control</h3>
-            <p>
+            <p data-scrub="text">
               Coordinate with UK/US Journal Managers, editors, and authors on editorial queries, missing assets, invoices, APC waivers, member discounts, privacy removals, copyright and color-fee letters, embargo enforcement, release-hold verifications, and license compliance prior to release.
             </p>
           </article>
 
-          <article class="bento-card spotlight-card reveal-up" style="--stagger: 5;">
+          <article class="bento-card spotlight-card">
             <div class="card-top">
               <span class="card-index">06</span>
               <span class="card-tag">LEADERSHIP &amp; ESCALATIONS</span>
             </div>
             <h3>Login Audits, Team Backup &amp; Escalations</h3>
-            <p>
-              Senior Administrator on an <strong>8-member account</strong> (25&ndash;30 person delivery unit), auditing <strong>8 individual team member logins/accounts</strong> ahead of cut-offs to complete any pending tasks same-day and raise follow-up queries next day. Resolve bottlenecks and post-publication escalations directly through <strong>Authors, Journal Managers (JMs), Research Support, Open Access (OAF) teams, and relevant internal teams</strong>.
+            <p data-scrub="text">
+              Senior Administrator on an <strong>8-member account</strong> (25-30 person delivery unit), auditing all <strong>8 team logins</strong> ahead of UK/European cut-offs to complete pending tasks the same day and raise follow-up queries the next day. Resolve bottlenecks and post-publication escalations directly with <strong>authors, Journal Managers (JMs), Research Support, Open Access (OAF) teams, and relevant internal teams</strong>.
             </p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 2: SYSTEMS & CORE COMPETENCIES -->
-    <section class="section section-bordered" id="systems" aria-labelledby="systems-heading">
-      <div class="container">
-        <div class="section-header reveal-up">
-          <span class="section-eyebrow">02 / PLATFORMS &amp; COMPETENCIES</span>
-          <h2 id="systems-heading" class="section-title">Publisher Ecosystem &amp; Core Strengths</h2>
-        </div>
+    <!-- SECTION 2: ZERO-LAG BOXLESS ROLLING SKILL REEL (Single Continuous Sticky Stage) -->
+    <section class="skills-reel-section" id="skills-reel" aria-labelledby="reel-section-heading">
+      <span id="systems" class="sr-anchor" aria-hidden="true"></span>
+      <div class="reel-runway" id="reelRunway">
+        <div class="reel-sticky">
+          <div class="container reel-stage-inner">
+            <div class="reel-header-slot">
+              <span class="section-eyebrow">PLATFORMS &amp; COMPETENCIES</span>
+              <h2 id="reel-section-heading" class="sr-only">Publisher Ecosystem &amp; Core Strengths</h2>
+              <div class="reel-group-header" id="reelGroupHeader" aria-live="polite">
+                <span class="reel-group-label is-active" data-group="0">01 &mdash; Systems &amp; Skills</span>
+                <span class="reel-group-label" data-group="1">02 &mdash; Operations, Reporting &amp; Compliance</span>
+                <span class="reel-group-label" data-group="2">03 &mdash; Stakeholder &amp; People Leadership</span>
+              </div>
+            </div>
 
-        <div class="skills-layout">
-          <div class="skill-group spotlight-card reveal-up" style="--stagger: 0;">
-            <div class="skill-group-header">
-              <span class="dot-indicator dot-blue" aria-hidden="true"></span>
-              <h3>Publishing &amp; Workflow Systems</h3>
-            </div>
-            <div class="pill-cloud">
-              <span class="skill-pill">Elsevier PTS (Production Tracking System)</span>
-              <span class="skill-pill">Elsevier EW Site</span>
-              <span class="skill-pill">Proof Central (PC)</span>
-              <span class="skill-pill">Journal Style Sheets (JSS)</span>
-              <span class="skill-pill">XML Order Generation</span>
-              <span class="skill-pill">STM Journal Workflows</span>
-              <span class="skill-pill">Metadata &amp; Structural Auditing</span>
-            </div>
-          </div>
+            <div class="reel-viewport" role="region" aria-label="Skills and competencies index">
+              <div class="reel-hairline reel-hairline-top" aria-hidden="true"></div>
+              <div class="reel-track" id="reelTrack">
+                <div class="reel-group" data-group-block="0">
+                  <h3 class="reel-static-heading">01 &mdash; Systems &amp; Skills</h3>
+                  <ol class="reel-list" start="1">
+                    <li class="reel-item" data-reel-idx="0">Metadata &amp; Structural Auditing</li>
+                    <li class="reel-item" data-reel-idx="1">STM Journal Workflows</li>
+                    <li class="reel-item" data-reel-idx="2">XML Order Generation</li>
+                    <li class="reel-item" data-reel-idx="3">Journal Style Sheets (JSS)</li>
+                    <li class="reel-item" data-reel-idx="4">Proof Central (PC)</li>
+                    <li class="reel-item" data-reel-idx="5">Elsevier EW Site</li>
+                    <li class="reel-item reel-item-long" data-reel-idx="6">Elsevier PTS (Production Tracking System)</li>
+                  </ol>
+                </div>
 
-          <div class="skill-group spotlight-card reveal-up" style="--stagger: 1;">
-            <div class="skill-group-header">
-              <span class="dot-indicator dot-emerald" aria-hidden="true"></span>
-              <h3>Operations, Reporting &amp; Compliance</h3>
-            </div>
-            <div class="pill-cloud">
-              <span class="skill-pill">SLA &amp; Login Audit Governance</span>
-              <span class="skill-pill">Daily EOD &amp; Status Reporting</span>
-              <span class="skill-pill">Embargo &amp; Release-Hold Control</span>
-              <span class="skill-pill">License &amp; Copyright Compliance</span>
-              <span class="skill-pill">Business Continuity Operations</span>
-              <span class="skill-pill">Microsoft Excel, Word &amp; PowerPoint</span>
-              <span class="skill-pill">Adobe Acrobat</span>
-            </div>
-          </div>
+                <div class="reel-group" data-group-block="1">
+                  <h3 class="reel-static-heading">02 &mdash; Operations, Reporting &amp; Compliance</h3>
+                  <ol class="reel-list" start="8">
+                    <li class="reel-item" data-reel-idx="7">Adobe Acrobat</li>
+                    <li class="reel-item" data-reel-idx="8">Microsoft Excel, Word &amp; PowerPoint</li>
+                    <li class="reel-item" data-reel-idx="9">Business Continuity Operations</li>
+                    <li class="reel-item" data-reel-idx="10">License &amp; Copyright Compliance</li>
+                    <li class="reel-item" data-reel-idx="11">Embargo &amp; Release-Hold Control</li>
+                    <li class="reel-item" data-reel-idx="12">Daily EOD &amp; Status Reporting</li>
+                    <li class="reel-item" data-reel-idx="13">SLA &amp; Login Audit Governance</li>
+                  </ol>
+                </div>
 
-          <div class="skill-group spotlight-card reveal-up" style="--stagger: 2;">
-            <div class="skill-group-header">
-              <span class="dot-indicator dot-violet" aria-hidden="true"></span>
-              <h3>Stakeholder &amp; People Leadership</h3>
-            </div>
-            <div class="pill-cloud">
-              <span class="skill-pill">Stakeholder Management (UK / US)</span>
-              <span class="skill-pill">Author &amp; Editor Customer Service</span>
-              <span class="skill-pill">Proof Central &amp; Email Correction Review</span>
-              <span class="skill-pill">APC Waiver, OAF &amp; Invoice Support</span>
-              <span class="skill-pill">Team Mentoring &amp; Live Task Approval</span>
-              <span class="skill-pill">Cross-Channel Escalation Handling</span>
+                <div class="reel-group" data-group-block="2">
+                  <h3 class="reel-static-heading">03 &mdash; Stakeholder &amp; People Leadership</h3>
+                  <ol class="reel-list" start="15">
+                    <li class="reel-item" data-reel-idx="14">Stakeholder Management (UK / US)</li>
+                    <li class="reel-item" data-reel-idx="15">Author &amp; Editor Customer Service</li>
+                    <li class="reel-item" data-reel-idx="16">Proof Central &amp; Email Correction Review</li>
+                    <li class="reel-item" data-reel-idx="17">APC Waiver, OAF &amp; Invoice Support</li>
+                    <li class="reel-item" data-reel-idx="18">Team Mentoring &amp; Live Task Approval</li>
+                    <li class="reel-item" data-reel-idx="19">Cross-Channel Escalation Handling</li>
+                  </ol>
+                </div>
+              </div>
+              <div class="reel-hairline reel-hairline-bottom" aria-hidden="true"></div>
             </div>
           </div>
         </div>
       </div>
     </section>
-
     <!-- SECTION 3: CAREER PROGRESSION & HONORS -->
     <section class="section" id="experience" aria-labelledby="experience-heading">
       <div class="container">
-        <div class="section-header reveal-up">
+        <div class="section-header">
           <span class="section-eyebrow">03 / EXPERIENCE &amp; RECOGNITION</span>
-          <h2 id="experience-heading" class="section-title">5+ Years of Progressive Ownership</h2>
-          <p class="section-desc">
-            TNQ Technologies (TNQTech &mdash; A Lumina Datamatics Company) &middot; Chennai, India &middot; UK/US Shift Alignment
+          <h2 id="experience-heading" class="section-title scrub-heading" data-scrub="heading">5+ Years of Progressive Ownership</h2>
+          <p class="section-desc" data-scrub="text">
+            TNQ Technologies (TNQTech - A Lumina Datamatics Company) &middot; Chennai, India &middot; UK/US Shift Alignment
           </p>
         </div>
 
         <div class="experience-grid">
           <!-- Left: Career Progression Timeline -->
-          <div class="timeline reveal-up">
+          <div class="timeline">
             <article class="timeline-item active">
               <div class="timeline-marker" aria-hidden="true"></div>
               <div class="timeline-content spotlight-card">
                 <div class="timeline-meta">
-                  <span class="badge badge-live"><time datetime="2024-01">JAN 2024</time> &ndash; PRESENT</span>
+                  <span class="badge badge-live"><time datetime="2024-01">JAN 2024</time> - PRESENT</span>
                   <span class="timeline-loc">Chennai &middot; STM Journal Operations</span>
                 </div>
-                <h3>Senior Associate &ndash; Journal Administration</h3>
-                <p class="timeline-org">TNQ Technologies (TNQTech &mdash; A Lumina Datamatics Company)</p>
+                <h3>Senior Associate - Journal Administration</h3>
+                <p class="timeline-org">TNQ Technologies (TNQTech - A Lumina Datamatics Company)</p>
                 <ul class="timeline-list">
-                  <li>Own end-to-end administration across 35+ Elsevier STM journals (50+ daily manuscripts, 1,000+ monthly) within 1&ndash;2 day SLAs, covering raw manuscript/title-page verification and XML order triggering for QC pass.</li>
-                  <li>Serve as Senior Administrator on an 8-member account (25&ndash;30 person delivery unit) and operational backup to the Team Lead and Manager, approving live tasks and mentoring new joiners.</li>
-                  <li>Monitor and audit all 8 individual team member logins/accounts ahead of UK/European cut-offs (4:30 AM IST) to verify every on-due task is completed; complete any pending or leftover tasks same-day to guarantee delivery and raise follow-up queries to the respective team members the next day, alongside daily EOD status reports across 2.5+ years of UK/US shift alignment.</li>
-                  <li>Drive embargo, release-hold, and license compliance decisions while resolving production bottlenecks, color-charge escalations, and post-publication escalations directly through Authors, Journal Managers (JMs), Research Support, Open Access (OAF) teams, and relevant internal teams.</li>
-                  <li>Selected for core alternate-hub business continuity deployment to TNQTech&rsquo;s Coimbatore facility during an infrastructure disruption to protect client delivery schedules.</li>
+                  <li data-scrub="text">Own end-to-end administration across 35+ Elsevier STM journals (50+ daily manuscripts, 1,000+ monthly) within 1-2 day SLAs, covering raw manuscript and title-page verification and XML order triggering for QC.</li>
+                  <li data-scrub="text">Serve as Senior Administrator on an 8-member account (25-30 person delivery unit) and operational backup to the Team Lead and Manager, approving live tasks and mentoring new joiners.</li>
+                  <li data-scrub="text">Audit all 8 team logins ahead of UK/European cut-offs (4:30 AM IST) to verify every due task is complete; complete pending tasks the same day, raise follow-up queries the next day, and send daily EOD status reports across 2.5+ years of UK/US shift alignment.</li>
+                  <li data-scrub="text">Drive embargo, release-hold, and license compliance decisions while resolving production bottlenecks, color-charge escalations, and post-publication escalations with authors, Journal Managers (JMs), Research Support, Open Access (OAF) teams, and relevant internal teams.</li>
+                  <li data-scrub="text">Selected for alternate-hub business continuity deployment to TNQTech&rsquo;s Coimbatore facility during an infrastructure disruption to protect client delivery schedules.</li>
                 </ul>
               </div>
             </article>
@@ -647,15 +660,15 @@
               <div class="timeline-marker" aria-hidden="true"></div>
               <div class="timeline-content spotlight-card">
                 <div class="timeline-meta">
-                  <span class="badge"><time datetime="2022-04">APR 2022</time> &ndash; <time datetime="2023-12">DEC 2023</time></span>
+                  <span class="badge"><time datetime="2022-04">APR 2022</time> - <time datetime="2023-12">DEC 2023</time></span>
                   <span class="timeline-loc">Chennai</span>
                 </div>
-                <h3>Associate &ndash; Journal Administration</h3>
+                <h3>Associate - Journal Administration</h3>
                 <p class="timeline-org">TNQ Technologies (TNQTech)</p>
                 <ul class="timeline-list">
-                  <li>Processed manuscript intake and metadata administration in Elsevier PTS and EW Site in line with Journal Style Sheets (JSS).</li>
-                  <li>Audited 35&ndash;40 metadata and structural fields per live on-due manuscript within 1&ndash;2 day SLAs, including titles, author affiliations, issue mapping, embargo dates, and license terms.</li>
-                  <li>Verified color graphics counts and pricing per journal policy; inspected figures, tables, and supplementary files before production release.</li>
+                  <li data-scrub="text">Processed manuscript intake and metadata administration in Elsevier PTS and EW Site in line with Journal Style Sheets (JSS).</li>
+                  <li data-scrub="text">Audited 35-40 metadata and structural fields per live manuscript within 1-2 day SLAs, including titles, author affiliations, issue mapping, embargo dates, and license terms.</li>
+                  <li data-scrub="text">Verified color graphics counts and pricing per journal policy; inspected figures, tables, and supplementary files before production release.</li>
                 </ul>
               </div>
             </article>
@@ -664,25 +677,25 @@
               <div class="timeline-marker" aria-hidden="true"></div>
               <div class="timeline-content spotlight-card">
                 <div class="timeline-meta">
-                  <span class="badge"><time datetime="2021-09">SEP 2021</time> &ndash; <time datetime="2022-03">MAR 2022</time></span>
+                  <span class="badge"><time datetime="2021-09">SEP 2021</time> - <time datetime="2022-03">MAR 2022</time></span>
                   <span class="timeline-loc">Chennai</span>
                 </div>
-                <h3>Trainee &ndash; Journal Administration</h3>
+                <h3>Trainee - Journal Administration</h3>
                 <p class="timeline-org">TNQ Technologies (TNQTech)</p>
                 <ul class="timeline-list">
-                  <li>Completed intensive onboarding in STM publishing workflows, Elsevier PTS, EW Site, and Journal Style Sheets (JSS), transitioning ahead of schedule into full production ownership.</li>
+                  <li data-scrub="text">Completed intensive onboarding in STM publishing workflows, Elsevier PTS, EW Site, and Journal Style Sheets (JSS), transitioning ahead of schedule into full production ownership.</li>
                 </ul>
               </div>
             </article>
           </div>
 
           <!-- Right: Awards & Recognition Cards -->
-          <aside class="awards-column reveal-up" style="--stagger: 1;" aria-label="Awards and Recognition">
+          <aside class="awards-column" aria-label="Awards and Recognition">
             <div class="award-card spotlight-card">
               <div class="award-badge">HONOR &middot; <time datetime="2026-12">DEC 2026</time></div>
               <h3>Long Service Award (5 Years)</h3>
               <p class="award-issuer">TNQTech (A Lumina Datamatics Company)</p>
-              <p class="award-desc">
+              <p class="award-desc" data-scrub="text">
                 Recognized for completing 5 years of dedicated service (milestone completed <time datetime="2026-09-22">22-Sep-2026</time>) in STM journal administration, consistent SLA delivery, and account leadership.
               </p>
             </div>
@@ -691,16 +704,16 @@
               <div class="award-badge">PERFORMANCE &middot; <time datetime="2023-05">MAY 2023</time></div>
               <h3>Star Performer Award (#1 Associate)</h3>
               <p class="award-issuer">TNQ Technologies (TNQTech)</p>
-              <p class="award-desc">
-                Ranked #1 Associate across the Elsevier journal administration account for quality accuracy and SLA productivity.
+              <p class="award-desc" data-scrub="text">
+                Ranked #1 Associate across the team for quality accuracy and SLA productivity.
               </p>
             </div>
 
             <div class="award-card spotlight-card highlight-box">
               <div class="award-badge">TARGET ROLE ALIGNMENT</div>
               <h3>Ready for Publisher-Side Ownership</h3>
-              <p class="award-desc">
-                Direct daily partnership with UK and US Journal Managers inside Elsevier PTS provides immediate readiness to step into external editor/society relationship management, schedule forecasting, and continuous process improvement.
+              <p class="award-desc" data-scrub="text">
+                Direct daily partnership with UK and US Journal Managers inside Elsevier PTS provides a production-side foundation for publisher-side Journal Management and Publishing Operations roles.
               </p>
             </div>
           </aside>
@@ -711,27 +724,26 @@
     <!-- SECTION 4: EDUCATION & LANGUAGES -->
     <section class="section section-bordered" id="credentials" aria-labelledby="credentials-heading">
       <div class="container">
-        <div class="section-header reveal-up">
+        <div class="section-header">
           <span class="section-eyebrow">04 / EDUCATION &amp; LANGUAGES</span>
-          <h2 id="credentials-heading" class="section-title">Academic Foundation</h2>
+          <h2 id="credentials-heading" class="section-title scrub-heading" data-scrub="heading">Academic Foundation</h2>
         </div>
 
         <div class="credentials-grid">
-          <div class="cred-card spotlight-card reveal-up" style="--stagger: 0;">
-            <span class="cred-year">PURSUING | <time datetime="2026-04">APR 2026</time> &ndash; <time datetime="2028-04">APR 2028</time></span>
-            <h3>Master of Business Administration (Business Administration)</h3>
+          <div class="cred-card spotlight-card">
+            <span class="cred-year">PURSUING | <time datetime="2026-04">APR 2026</time> - <time datetime="2028-04">APR 2028</time></span>
+            <h3>Master of Business Administration (MBA) - Business Administration</h3>
             <p class="cred-inst">Madurai Kamaraj University, Centre for Distance and Online Education (CDOE)</p>
-            <p class="cred-detail">Focus on operations management, process optimization, stakeholder governance, and organizational leadership.</p>
           </div>
 
-          <div class="cred-card spotlight-card reveal-up" style="--stagger: 1;">
-            <span class="cred-year"><time datetime="2018-06">JUN 2018</time> &ndash; <time datetime="2021-05">MAY 2021</time></span>
+          <div class="cred-card spotlight-card">
+            <span class="cred-year"><time datetime="2018-06">JUN 2018</time> - <time datetime="2021-05">MAY 2021</time></span>
             <h3>Bachelor of Computer Applications, Computer Science</h3>
             <p class="cred-inst">Madurai Kamaraj University</p>
-            <p class="cred-detail">Technical foundation in structured data, XML workflows, database systems, and digital publishing tools.</p>
+            <p class="cred-detail" data-scrub="text">Technical foundation in structured data, XML workflows, database systems, and digital publishing tools.</p>
           </div>
 
-          <div class="cred-card spotlight-card reveal-up" style="--stagger: 2;">
+          <div class="cred-card spotlight-card">
             <span class="cred-year">COMMUNICATION</span>
             <h3>Languages</h3>
             <div class="lang-list">
@@ -749,77 +761,87 @@
       </div>
     </section>
 
-    <!-- SECTION 5: QUICK ANSWERS / FAQ (AEO & GEO Optimization) -->
+    <!-- SECTION 5: QUICK ANSWERS / FAQ (All 5 Start Collapsed, grid-template-rows Accordion) -->
     <section class="section" id="faq" aria-labelledby="faq-heading">
       <div class="container">
-        <div class="section-header reveal-up">
+        <div class="section-header">
           <span class="section-eyebrow">05 / QUICK ANSWERS</span>
-          <h2 id="faq-heading" class="section-title">Profile &amp; Capabilities FAQ</h2>
-          <p class="section-desc">
-            Concise, verifiable answers about Jeevan Surya&rsquo;s STM publishing experience, platforms, metrics, recognition, and role availability.
+          <h2 id="faq-heading" class="section-title scrub-heading" data-scrub="heading">Profile &amp; Capabilities FAQ</h2>
+          <p class="section-desc" data-scrub="text">
+            Short, verifiable answers to what hiring managers ask after scanning the page.
           </p>
         </div>
 
-        <div class="faq-list reveal-up">
-          <details class="faq-item spotlight-card">
-            <summary class="faq-question">
-              <span>Who is Jeevan Surya?</span>
+        <div class="faq-list">
+          <div class="faq-item spotlight-card" data-open="false">
+            <button type="button" class="faq-question" id="faq-btn-1" aria-expanded="false" aria-controls="faq-panel-1">
+              <span>Is Jeevan ready to step up from vendor-side production to a Journal Manager role?</span>
               <span class="faq-icon" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-answer">
-              <p>Jeevan Surya (also known as Jeevan Surya S) is a Senior Associate in Journal Administration at TNQ Technologies (TNQTech &mdash; A Lumina Datamatics Company). With 5+ years of continuous STM academic publishing experience since September 2021, he manages 35+ Elsevier STM journals, stakeholder communications, metadata compliance, and SLA-governed production workflows.</p>
+            </button>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq-panel-inner">
+                <div class="faq-answer">
+                  <p>For 5+ years he has worked on the production side of the Journal Manager relationship: daily contact with UK/US Journal Managers, intake compliance decisions, and escalations with Research Support and Open Access teams. A publisher-side role adds ownership of editor and society relationships and schedules; he brings the production knowledge that makes those conversations accurate.</p>
+                </div>
+              </div>
             </div>
-          </details>
+          </div>
 
-          <details class="faq-item spotlight-card">
-            <summary class="faq-question">
-              <span>Which publishing platforms and workflow systems does Jeevan Surya specialize in?</span>
+          <div class="faq-item spotlight-card" data-open="false">
+            <button type="button" class="faq-question" id="faq-btn-2" aria-expanded="false" aria-controls="faq-panel-2">
+              <span>How does he handle UK/US time zones and night shifts?</span>
               <span class="faq-icon" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-answer">
-              <p>Jeevan Surya works daily inside Elsevier PTS (Production Tracking System), Elsevier EW Site, Journal Style Sheets (JSS), XML order generation workflows, online proofing portals, and enterprise ticketing tools. He also uses Microsoft Excel, Word, PowerPoint, and Adobe Acrobat for reporting, proof checks, and operational documentation.</p>
+            </button>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+              <div class="faq-panel-inner">
+                <div class="faq-answer">
+                  <p>For 2.5+ years he has worked UK/US-aligned night shifts. Ahead of UK/European cut-offs (4:30 AM IST) he audits all 8 team logins, completes pending tasks the same day, raises follow-up queries the next day, and sends daily end-of-day status reports to management.</p>
+                </div>
+              </div>
             </div>
-          </details>
+          </div>
 
-          <details class="faq-item spotlight-card">
-            <summary class="faq-question">
-              <span>What is Jeevan Surya&rsquo;s operational scale and SLA track record?</span>
+          <div class="faq-item spotlight-card" data-open="false">
+            <button type="button" class="faq-question" id="faq-btn-3" aria-expanded="false" aria-controls="faq-panel-3">
+              <span>How does he handle escalations under tight SLAs?</span>
               <span class="faq-icon" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-answer">
-              <p>He independently manages 35+ Elsevier STM journals, processing 50+ daily manuscripts (1,000+ monthly) within strict 1&ndash;2 day turnaround SLAs. He audits 35&ndash;40 metadata and structural fields per live on-due manuscript in Elsevier PTS within 1&ndash;2 day SLAs, completes internal metadata edit/update requests on previously closed tasks within 60 minutes, and manages embargo, release-hold, copyright, and APC waiver compliance.</p>
+            </button>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+              <div class="faq-panel-inner">
+                <div class="faq-answer">
+                  <p>He resolves color-charge, production, and post-publication escalations directly with authors, Journal Managers, Research Support, Open Access, and internal teams, within 1-2 day SLAs for live manuscripts and a 60-minute turnaround for internal requests on closed tasks.</p>
+                </div>
+              </div>
             </div>
-          </details>
+          </div>
 
-          <details class="faq-item spotlight-card">
-            <summary class="faq-question">
-              <span>How has Jeevan Surya demonstrated leadership and business continuity?</span>
+          <div class="faq-item spotlight-card" data-open="false">
+            <button type="button" class="faq-question" id="faq-btn-4" aria-expanded="false" aria-controls="faq-panel-4">
+              <span>Is his experience limited to Elsevier?</span>
               <span class="faq-icon" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-answer">
-              <p>Jeevan Surya serves as the Senior Administrator on an 8-member flagship publishing account (within a 25&ndash;30 member operations unit) and acts as operational backup to the Team Lead and Manager. Across 2.5+ years of UK/US shift alignment, he monitored and audited all 8 individual team member logins/accounts ahead of UK/European cut-offs (4:30 AM IST), completed pending tasks same-day with next-day follow-up queries, delivered daily EOD reports, mentored new joiners via live task approvals, and deployed to TNQTech&rsquo;s Coimbatore facility during an infrastructure disruption.</p>
+            </button>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+              <div class="faq-panel-inner">
+                <div class="faq-answer">
+                  <p>His platform depth is Elsevier-specific: PTS, EW Site, and Proof Central across 35+ journals. The underlying disciplines (metadata audit, embargo and license control, SLA tracking, and author support) apply across publishers.</p>
+                </div>
+              </div>
             </div>
-          </details>
+          </div>
 
-          <details class="faq-item spotlight-card">
-            <summary class="faq-question">
-              <span>What awards and academic credentials does Jeevan Surya hold?</span>
+          <div class="faq-item spotlight-card" data-open="false">
+            <button type="button" class="faq-question" id="faq-btn-5" aria-expanded="false" aria-controls="faq-panel-5">
+              <span>How can I contact him?</span>
               <span class="faq-icon" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-answer">
-              <p>He received the Long Service Award (5 Years, Dec 2026) and the Star Performer Award (#1 Associate, May 2023) at TNQTech. He is pursuing a Master of Business Administration (Business Administration) at Madurai Kamaraj University, Centre for Distance and Online Education (CDOE) (Pursuing | Apr 2026 &ndash; Apr 2028) and holds a Bachelor of Computer Applications in Computer Science (Jun 2018 &ndash; May 2021) from Madurai Kamaraj University.</p>
+            </button>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5">
+              <div class="faq-panel-inner">
+                <div class="faq-answer">
+                  <p>Use the Email, LinkedIn, or WhatsApp buttons, or the profile links, in the <a href="#contact" class="inline-link">Connect</a> section below to message him directly.</p>
+                </div>
+              </div>
             </div>
-          </details>
-
-          <details class="faq-item spotlight-card">
-            <summary class="faq-question">
-              <span>What roles and locations is Jeevan Surya currently open to?</span>
-              <span class="faq-icon" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-answer">
-              <p>Jeevan Surya is open to Journal Manager and Publishing Operations roles in Chennai (Remote, Hybrid, or Onsite), leveraging 5+ years of direct UK and US Journal Manager collaboration, STM workflow ownership, and process improvement experience. Reach out directly through the Email, LinkedIn, and profile links in the <a href="#contact" class="inline-link">Connect</a> section below.</p>
-            </div>
-          </details>
+          </div>
         </div>
       </div>
     </section>
@@ -827,12 +849,12 @@
     <!-- SECTION 6: CONTACT -->
     <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
       <div class="container">
-        <div class="contact-box spotlight-card reveal-up">
+        <div class="contact-box spotlight-card">
           <div class="contact-left">
             <span class="section-eyebrow">06 / CONNECT</span>
-            <h2 id="contact-heading">Let&rsquo;s Discuss Journal Operations &amp; Publishing Opportunities</h2>
-            <p>
-              Available for <strong>Journal Manager</strong> and <strong>Publishing Operations</strong> roles in <strong>Chennai (Remote/Hybrid /Onsite)</strong>. Reach out directly via email and LinkedIn.
+            <h2 id="contact-heading" class="scrub-heading" data-scrub="heading">Let&rsquo;s Discuss Journal Operations &amp; Publishing Opportunities</h2>
+            <p data-scrub="text">
+              Available for <strong>Journal Manager</strong> and <strong>Publishing Operations</strong> roles in <strong>Chennai (Remote, Hybrid or Onsite)</strong>. Reach out directly via email, LinkedIn or WhatsApp.
             </p>
           </div>
 
@@ -842,49 +864,81 @@
               <span class="contact-tile-value">Chennai, Tamil Nadu, India</span>
             </div>
 
-            <a href="assets/docs/Jeevan_Surya_Resume.pdf" target="_blank" rel="noopener noreferrer" class="contact-tile contact-brand-tile" aria-label="View Resume PDF (opens in a new tab)">
+            <a href="assets/docs/Jeevan_Surya_Resume.pdf" target="_blank" rel="noopener noreferrer" class="contact-tile contact-brand-tile contact-card-resume" aria-label="View Resume PDF (opens in a new tab)">
               <span class="contact-brand-main">
-                <img src="assets/icons/resume.svg" alt="" aria-hidden="true" width="22" height="22" class="contact-brand-icon" decoding="async" />
+                <svg class="contact-brand-icon contact-icon-resume" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                  <path d="M6 2.5h8.2L19 7.3v12.7a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 20V4a1.5 1.5 0 0 1 1.5-1.5z" fill="#FFFFFF" stroke="#B8832E" stroke-width="1.4" stroke-linejoin="round" />
+                  <path d="M14 2.5V7.5H19Z" fill="#EDE4D3" stroke="#B8832E" stroke-width="1.1" stroke-linejoin="round" />
+                  <rect x="7.5" y="6.2" width="4.4" height="1.9" rx="0.6" fill="#B8832E" />
+                  <line class="icon-resume-line rl-1" x1="7.5" y1="11.2" x2="16.2" y2="11.2" stroke="#334155" stroke-width="1.5" stroke-linecap="round" />
+                  <line class="icon-resume-line rl-2" x1="7.5" y1="14.3" x2="15.2" y2="14.3" stroke="#475569" stroke-width="1.5" stroke-linecap="round" />
+                  <line class="icon-resume-line rl-3" x1="7.5" y1="17.4" x2="12.8" y2="17.4" stroke="#64748B" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
                 <span class="contact-brand-name">View Resume</span>
               </span>
               <span class="contact-brand-arrow" aria-hidden="true">&nearr;</span>
             </a>
 
-            <a href="#contact" id="contactEmailCard" role="button" class="contact-tile contact-brand-tile" aria-label="Send an email">
+            <a href="#contact" id="contactEmailCard" role="button" class="contact-tile contact-brand-tile contact-card-email" aria-label="Send an email">
               <span class="contact-brand-main">
-                <img src="assets/icons/email.svg" alt="" aria-hidden="true" width="22" height="22" class="contact-brand-icon" decoding="async" />
+                <svg class="contact-brand-icon contact-icon-email" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                  <rect x="2" y="5" width="20" height="15" rx="3" fill="#2B3E5C" stroke="#C9973E" stroke-width="1.5" />
+                  <rect class="icon-mail-letter" x="5.2" y="6.8" width="13.6" height="9" rx="1" fill="#F8F5EE" />
+                  <path d="M2.4 6.5 L12 13.4 L21.6 6.5 V17.2 A2.4 2.4 0 0 1 19.2 19.6 H4.8 A2.4 2.4 0 0 1 2.4 17.2 Z" fill="#2B3E5C" />
+                  <path d="M2.6 19 9.2 12.6M21.4 19 14.8 12.6" stroke="#E5C170" stroke-width="1.15" stroke-linecap="round" />
+                  <path class="icon-mail-flap" d="M2.6 6.2 L12 13 L21.4 6.2 Z" fill="#C9973E" stroke="#2B3E5C" stroke-width="0.9" stroke-linejoin="round" />
+                </svg>
                 <span class="contact-brand-name">Email</span>
               </span>
               <span class="contact-brand-arrow" aria-hidden="true">&nearr;</span>
             </a>
 
-            <a href="https://www.linkedin.com/in/jeevan-surya-s" target="_blank" rel="noopener noreferrer" class="contact-tile contact-brand-tile" aria-label="Visit LinkedIn profile (opens in a new tab)">
+            <a href="https://www.linkedin.com/in/jeevan-surya-s" target="_blank" rel="noopener noreferrer" class="contact-tile contact-brand-tile contact-card-linkedin" aria-label="Visit LinkedIn profile (opens in a new tab)">
               <span class="contact-brand-main">
-                <img src="assets/icons/linkedin.svg" alt="" aria-hidden="true" width="22" height="22" class="contact-brand-icon" decoding="async" />
+                <svg class="contact-brand-icon contact-icon-linkedin" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                  <rect x="1" y="1" width="22" height="22" rx="3" fill="#FFFFFF" />
+                  <path fill="#0A66C2" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
                 <span class="contact-brand-name">LinkedIn</span>
               </span>
               <span class="contact-brand-arrow" aria-hidden="true">&nearr;</span>
             </a>
 
-            <a href="#contact" id="contactWhatsAppCard" role="button" class="contact-tile contact-brand-tile" aria-label="Message on WhatsApp">
+            <a href="https://wa.me/916379165811" target="_blank" rel="noopener noreferrer" id="contactWhatsAppCard" class="contact-tile contact-brand-tile contact-card-whatsapp" aria-label="Message on WhatsApp (opens in a new tab)">
               <span class="contact-brand-main">
-                <img src="assets/icons/whatsapp.svg" alt="" aria-hidden="true" width="22" height="22" class="contact-brand-icon" decoding="async" />
+                <span class="icon-wa-wrap" aria-hidden="true">
+                  <span class="icon-wa-ring"></span>
+                  <svg class="contact-brand-icon contact-icon-whatsapp" viewBox="0 0 28 28" width="22" height="22">
+                    <rect width="28" height="28" rx="6" fill="#25D366" />
+                    <g transform="translate(5.0, 5.0) scale(0.75)">
+                      <path class="icon-wa-mark" fill="#FFFFFF" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                    </g>
+                  </svg>
+                </span>
                 <span class="contact-brand-name">WhatsApp</span>
               </span>
               <span class="contact-brand-arrow" aria-hidden="true">&nearr;</span>
             </a>
 
-            <a href="https://theorg.com/org/tnqtech/person/jeevan-surya" target="_blank" rel="noopener noreferrer" class="contact-tile contact-brand-tile" aria-label="Visit The Org profile (opens in a new tab)">
+            <a href="https://theorg.com/org/tnqtech/person/jeevan-surya" target="_blank" rel="noopener noreferrer" class="contact-tile contact-brand-tile contact-card-theorg" aria-label="Visit The Org profile (opens in a new tab)">
               <span class="contact-brand-main">
-                <img src="assets/icons/the-org.svg" alt="" aria-hidden="true" width="22" height="22" class="contact-brand-icon" decoding="async" />
+                <svg class="contact-brand-icon contact-icon-theorg" viewBox="18 18 92 92" width="22" height="22" aria-hidden="true">
+                  <rect x="20" y="20" width="88" height="88" rx="20" fill="#111318" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="3" />
+                  <path class="icon-theorg-mark" fill="#F8FAFC" d="M56 40 H72 V49 A8 8 0 0 0 80 57 H94 A8 8 0 0 1 102 65 V87 H87 V73 H72 V57 H56 V73 H40 V87 H25 V65 A8 8 0 0 1 33 57 H48 A8 8 0 0 0 56 49 Z" />
+                </svg>
                 <span class="contact-brand-name">The Org</span>
               </span>
               <span class="contact-brand-arrow" aria-hidden="true">&nearr;</span>
             </a>
 
-            <a href="https://about.me/jeevansurya" target="_blank" rel="noopener noreferrer" class="contact-tile contact-brand-tile" aria-label="Visit about.me profile (opens in a new tab)">
+            <a href="https://about.me/jeevansurya" target="_blank" rel="noopener noreferrer" class="contact-tile contact-brand-tile contact-card-aboutme" aria-label="Visit about.me profile (opens in a new tab)">
               <span class="contact-brand-main">
-                <img src="assets/icons/about-me.svg" alt="" aria-hidden="true" width="22" height="22" class="contact-brand-icon" decoding="async" />
+                <svg class="contact-brand-icon contact-icon-aboutme" viewBox="0 0 28 28" width="22" height="22" aria-hidden="true">
+                  <rect width="28" height="28" rx="6" fill="#00A98F" />
+                  <g transform="translate(2, 2)">
+                    <path fill="#FFFFFF" d="M3.158 9.897v4.131h.65v-.408c.23.297.577.483.961.483.768 0 1.332-.582 1.332-1.573 0-.967-.558-1.568-1.332-1.568-.372 0-.719.168-.96.49V9.897Zm10.285.322v.818h-.495v.563h.495v1.729c0 .501.26.774.769.774.297 0 .49-.087.607-.192l-.155-.496a.4.4 0 0 1-.285.112c-.186 0-.285-.155-.285-.36V11.6h.607v-.563h-.607v-.818zm-5.488.743c-.954 0-1.536.706-1.536 1.567 0 .855.582 1.574 1.536 1.574s1.537-.719 1.537-1.574c0-.86-.583-1.567-1.537-1.567m14.577 0c-.886 0-1.518.7-1.518 1.567 0 .948.663 1.574 1.567 1.574.47 0 .91-.155 1.214-.44l-.297-.427c-.217.216-.557.334-.855.334-.564 0-.898-.378-.948-.824H24v-.16c0-.942-.57-1.624-1.468-1.624m-4.576 0c-.459 0-.849.298-.979.477v-.402h-.65v2.991h.65v-2.093c.137-.192.403-.397.694-.397.354 0 .49.217.49.54v1.95h.65v-2.093c.13-.199.403-.397.694-.397.353 0 .495.217.495.54v1.95h.65v-2.161c0-.607-.315-.905-.86-.905-.453 0-.85.28-1.016.545-.1-.322-.372-.545-.818-.545m-16.55 0c-.477 0-.91.15-1.257.484l.272.452a1.2 1.2 0 0 1 .886-.384c.41 0 .7.21.7.557v.446c-.223-.254-.563-.384-.972-.384-.49 0-1.035.285-1.035.979 0 .656.551.99 1.035.99.396 0 .75-.142.972-.402v.328h.65V12.04c0-.799-.582-1.078-1.25-1.078m8.449.075v2.118c0 .607.322.948.966.948.47 0 .842-.235 1.053-.471v.396h.65v-2.991h-.65v2.1a.99.99 0 0 1-.762.39c-.372 0-.607-.149-.607-.613v-1.877zm12.67.458c.589 0 .83.434.85.787H21.69c.025-.36.285-.787.837-.787m-17.942.043c.514 0 .843.415.843.992 0 .582-.329.997-.843.997a.98.98 0 0 1-.774-.397v-1.189a.98.98 0 0 1 .774-.403m3.372 0c.558 0 .861.465.861.991 0 .533-.303.998-.86.998-.552 0-.862-.465-.862-.997 0-.527.31-.992.861-.992m-6.66 1.041c.279 0 .557.105.712.31v.458c-.155.204-.433.31-.712.31-.366 0-.644-.21-.644-.539c0-.322.278-.539.644-.539m14.269.65a.44.44 0 0 0-.434.428c0 .235.198.44.434.44a.445.445 0 0 0 .434-.44.44.44 0 0 0-.434-.428" />
+                  </g>
+                </svg>
                 <span class="contact-brand-name">about.me</span>
               </span>
               <span class="contact-brand-arrow" aria-hidden="true">&nearr;</span>
@@ -898,12 +952,9 @@
   <footer class="footer">
     <div class="container footer-inner">
       <p>&copy; <span id="currentYear">2026</span> Jeevan Surya. All rights reserved.</p>
-      <p class="footer-note">Senior Associate &ndash; Journal Administration &middot; Chennai / Tamil Nadu, India</p>
+      <p class="footer-note">Senior Associate - Journal Administration &middot; Chennai / Tamil Nadu, India</p>
     </div>
   </footer>
-
-  <!-- Toast Notification -->
-  <div class="toast" id="toast" role="status" aria-live="polite">Email copied to clipboard</div>
 
   <script src="assets/js/main.js" defer></script>
 </body>

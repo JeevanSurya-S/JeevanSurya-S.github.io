@@ -1,6 +1,6 @@
 # Jeevan Surya — Final Deployment-Ready GitHub Pages Portfolio
 
-Dark-enterprise portfolio for **Jeevan Surya** (*Senior Associate – Journal Administration*, STM Publishing Operations), live URL: **`https://jeevansurya-s.github.io/`**.
+Dark-enterprise portfolio (Archival Paper light default + Obsidian & Gold dark mode) for **Jeevan Surya** (*Senior Associate - Journal Administration*, STM Publishing Operations), live URL: **`https://jeevansurya-s.github.io/`**.
 
 Includes the placed resume PDF (`assets/docs/Jeevan_Surya_Resume.pdf`), verified Google Search Console meta tag, full SEO/AEO/GEO structured data (`@graph`), `sitemap.xml`, `robots.txt`, `llms.txt`, and `llms-full.txt`.
 
@@ -19,18 +19,17 @@ Includes the placed resume PDF (`assets/docs/Jeevan_Surya_Resume.pdf`), verified
 ├── README.md                     # Deployment & Google Search Console guide
 └── assets/
     ├── css/
-    │   └── style.css             # Responsive dark-enterprise styles, rectangular mobile menu, subtle italic contact values & flowing animations
+    │   └── style.css             # Archival Paper / Obsidian & Gold dual theme, pull-cord switch, 120Hz scroll & compact print stylesheet
     ├── js/
-    │   └── main.js               # Enhanced shiny particles, drawer auto-close on scroll & resilient reveals
+    │   └── main.js               # Dynamic hero constellation canvas, spring pull-cord, unified rAF scroll engine & FAQ accordion
+    ├── icons/                    # Local SVG brand icons (Resume, Email, LinkedIn, WhatsApp, The Org, about.me)
     └── docs/
         └── Jeevan_Surya_Resume.pdf  # Final attached resume PDF (wired to all Resume links)
 ```
 
-## Important: Keep Your Existing Root Images
+## Important: Root Image Files
 
-Do **NOT** delete these two image files if they already exist in your GitHub repository root (referenced in Open Graph / Twitter previews and JSON-LD `Person` schema):
-- `jeevan-surya.png`
-- `jeevan-surya-linkedin-thumbnail-hd.png`
+Keep any pre-existing root image files in your GitHub repository intact if present.
 
 ## Google Search Console (Pre-Configured)
 
@@ -43,7 +42,7 @@ Your verification meta tag is already baked into `index.html`:
 ## Deploy to GitHub Pages
 
 1. Unzip this package locally.
-2. Upload/replace all files in `https://github.com/JeevanSurya-S/JeevanSurya-S.github.io` (**keep** `jeevan-surya.png` and `jeevan-surya-linkedin-thumbnail-hd.png` if present) and commit to `main`.
+2. Upload/replace all updated files in `https://github.com/JeevanSurya-S/JeevanSurya-S.github.io` and commit to `main`.
 3. Wait 1–2 minutes for GitHub Pages to publish, then in [Google Search Console](https://search.google.com/search-console):
    - Click **Verify** on `https://jeevansurya-s.github.io/`
    - Submit `sitemap.xml` under **Sitemaps**
